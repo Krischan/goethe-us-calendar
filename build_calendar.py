@@ -19,10 +19,12 @@ Standard library only; no pip install needed.
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
@@ -54,7 +56,8 @@ DEFAULT_DURATION = timedelta(hours=2)  # when a page shows a start time only
 # instead of a bar across every day. Set to 0 to always show the full span.
 LONG_EVENT_DAYS = 14
 KEEP_DAYS = 400                         # drop archived events older than this
-USER_AGENT = "Mozilla/5.0 (personal calendar feed; +https://github.com)"
+USER_AGENT = "goethe-us-calendar/1.1 (personal calendar subscription; Python urllib)"
+PAGE_BLOCK_LIMIT = 3  # stop requesting event pages after this many 403s in a row
 
 TZ_ABBR = {
     "PT": "America/Los_Angeles", "PST": "America/Los_Angeles", "PDT": "America/Los_Angeles",
@@ -68,17 +71,32 @@ CITY = {c[0]: dict(code=c[0], short=c[1], name=c[2], tz=c[3], file=c[4]) for c i
 
 # ---------------------------------------------------------------- fetching
 
+class Blocked(Exception):
+    """The site refused the request (HTTP 403)."""
+
+
 def fetch(url: str, retries: int = 3) -> str:
+    headers = {"User-Agent": USER_AGENT,
+               "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+               "Accept-Language": "en-US,en;q=0.9",
+               "Accept-Encoding": "gzip"}
     last = None
     for attempt in range(retries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=30) as resp:
+                data = resp.read()
+                if resp.headers.get("Content-Encoding") == "gzip":
+                    data = gzip.decompress(data)
                 charset = resp.headers.get_content_charset() or "utf-8"
-                return resp.read().decode(charset, errors="replace")
+                return data.decode(charset, errors="replace")
+        except urllib.error.HTTPError as exc:
+            if exc.code == 403:
+                raise Blocked(f"HTTP 403 Forbidden for {url}") from None
+            last = exc
         except Exception as exc:  # noqa: BLE001
             last = exc
-            time.sleep(2 * (attempt + 1))
+        time.sleep(2 * (attempt + 1))
     raise RuntimeError(f"could not fetch {url}: {last}")
 
 
@@ -172,8 +190,75 @@ def parse_title(raw: str) -> dict:
     return out
 
 
+def _embedded_json(markup: str, marker: str) -> dict | None:
+    i = markup.find(marker)
+    if i < 0:
+        return None
+    j = markup.find("{", i)
+    try:
+        obj, _ = json.JSONDecoder().raw_decode(markup[j:])
+        return obj if isinstance(obj, dict) else None
+    except ValueError:
+        return None
+
+
+def _hhmm(s: str) -> str | None:
+    m = re.fullmatch(r"\s*(\d{1,2}):(\d{2})\s*", s or "")
+    return f"{int(m.group(1)):02d}:{m.group(2)}" if m else None
+
+
 def parse_detail_page(markup: str, ev_date: date, want_time: bool = True) -> dict:
     """Pull start/end time, time zone and venue out of an event page."""
+    # 1) The page's own "Save to calendar" data: var eventData = {...}
+    data = _embedded_json(markup, "var eventData")
+    if data and (data.get("start_time") or data.get("event_location") or data.get("timezone")):
+        out: dict = {}
+        if want_time and _hhmm(data.get("start_time", "")):
+            out["start"] = _hhmm(data["start_time"])
+            end = _hhmm(data.get("end_time", ""))
+            same_day = not data.get("end_date") or data.get("end_date") == data.get("start_date")
+            if end and same_day:
+                out["end"] = end
+        tz = (data.get("timezone") or "").strip()
+        if tz:
+            try:
+                ZoneInfo(tz)
+                out["tz"] = tz
+            except Exception:  # noqa: BLE001
+                pass
+        loc = html_to_text(data.get("event_location") or "").replace("\\,", ",").strip()
+        venue = _venue_from_page(markup)
+        if venue and loc and venue.split(",")[0] not in loc:
+            loc = f"{venue.split(',')[0]}, {loc}"
+        out["location"] = loc or venue
+        if not want_time:
+            out.pop("tz", None)
+        return {k: v for k, v in out.items() if v}
+
+    # 2) Fallback: read the visible text.
+    return _parse_visible_text(markup, ev_date, want_time)
+
+
+def _venue_from_page(markup: str) -> str | None:
+    """Venue name from the schema.org Event data, e.g. 'Goethe-Institut Washington'."""
+    for m in re.finditer(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', markup, re.S | re.I):
+        try:
+            data = json.loads(m.group(1))
+        except ValueError:
+            continue
+        nodes = data.get("@graph", [data]) if isinstance(data, dict) else data
+        for n in nodes if isinstance(nodes, list) else []:
+            if isinstance(n, dict) and n.get("@type") == "Event":
+                place = n.get("location") or {}
+                name = place.get("name") if isinstance(place, dict) else None
+                addr = place.get("address", {}) if isinstance(place, dict) else {}
+                town = addr.get("addressLocality") if isinstance(addr, dict) else None
+                if name:
+                    return f"{name}, {town}" if town and town not in name else name
+    return None
+
+
+def _parse_visible_text(markup: str, ev_date: date, want_time: bool) -> dict:
     lines = html_to_lines(markup)
     out: dict = {}
 
@@ -208,19 +293,13 @@ def parse_detail_page(markup: str, ev_date: date, want_time: bool = True) -> dic
                 out["end"] = f"{eh_em[0]:02d}:{eh_em[1]:02d}"
             if m.group("tz"):
                 out["tz"] = TZ_ABBR.get(m.group("tz").upper())
-        # Venue: text after the time on the same line, else the next line
-        # that isn't a label / price / date.
-        rest = ln[m.end():].strip(" ,|–-")
-        if 3 <= len(rest) <= 160 and not LOCATION_SKIP.match(rest):
-            out["location"] = rest
-        else:
-            loc = venue_after(window[i + 1:i + 5])
-            if loc:
-                out["location"] = loc
+        loc = _venue_from_page(markup) or venue_after(window[i + 1:i + 8], strict=True)
+        if loc:
+            out["location"] = loc
         return {k: v for k, v in out.items() if v}
 
-    # No time on the page (typical for exhibitions): look for a venue line.
-    loc = venue_after(window[1:8], strict=True)
+    # No time on the page (typical for exhibitions): venue only.
+    loc = _venue_from_page(markup) or venue_after(window[1:8], strict=True)
     if loc:
         out["location"] = loc
     return out
@@ -262,6 +341,104 @@ def parse_feed(xml_text: str, city: str) -> list[dict]:
             rec["end_date"] = parts["end_date"].isoformat()
         items.append(rec)
     return items
+
+
+# ---------------------------------------------------------------- times from descriptions
+
+_T = r"(\d{1,2})(?::(\d{2}))?\s*(a\.?\s?m\.?|p\.?\s?m\.?)?"
+DESC_TIME_RE = re.compile(
+    r"(?<![\d:/.])(?:" + _T + r"\s*(?:-|–|—|to|until)\s*)?" + _T + r"(?!\d|:\d)"
+    r"|\b(noon)\b", re.I)
+OPENING_HOURS_RE = re.compile(
+    r"\b(?:mon|tues|wednes|thurs|fri|satur|sun)days\b|opening hours|gallery hours|"
+    r"museum hours|hours:", re.I)
+DOORS_RE = re.compile(r"doors?\s*(?:open|at|:)|einlass", re.I)
+END_RE = re.compile(r"end of (?:the )?event|event ends|doors close|ends at|until", re.I)
+MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+
+
+def _to_24(h: int, mi: int, mer: str | None) -> tuple[int, int] | None:
+    if not 0 <= mi < 60:
+        return None
+    if mer:
+        if not 1 <= h <= 12:
+            return None
+        pm = mer.lower().startswith("p")
+        h = (h % 12) + (12 if pm else 0)
+    elif not 0 <= h <= 23:
+        return None
+    return h, mi
+
+
+def _mentions_date(text: str, d: date) -> bool:
+    t = text.lower()
+    mon = MONTHS[d.month - 1]
+    if re.search(rf"\b{mon}[a-z]*\.?\s+0?{d.day}(?:st|nd|rd|th)?\b", t):
+        return True
+    if re.search(rf"\b0?{d.day}(?:st|nd|rd|th)?\.?\s+(?:of\s+)?{mon}", t):
+        return True
+    return bool(re.search(rf"\b0?{d.month}/0?{d.day}\b", t))
+
+
+def times_from_description(text: str, d: date) -> dict:
+    """Best guess at start/end time from free text. Empty dict if unsure."""
+    found = []  # (start, end, kind, mentions_date, order)
+    lines = [ln for ln in re.split(r"\n|(?<=[.!?])\s+|•|\|", text or "") if ln.strip()]
+    for ln in lines:
+        if OPENING_HOURS_RE.search(ln):
+            continue
+        has_date = _mentions_date(ln, d)
+        for m in DESC_TIME_RE.finditer(ln):
+            if m.group(7):                                   # "noon"
+                start, end = (12, 0), None
+            else:
+                h1, m1, mer1, h2, m2, mer2 = m.groups()[:6]
+                if not mer2 and not mer1:
+                    continue                                 # bare numbers: too ambiguous
+                end = _to_24(int(h2), int(m2 or 0), mer2)
+                start = None
+                if h1 is not None:
+                    start = _to_24(int(h1), int(m1 or 0), mer1 or mer2)
+                    if start and end and not mer1 and start > end:   # "11 to 12 PM"
+                        start = _to_24(int(h1), int(m1 or 0), "am")
+                if start is None:
+                    start, end = end, None
+                if not mer2:                                 # "7:00 PM to 9" etc.
+                    end = None
+            if not start:
+                continue
+            before = ln[max(0, m.start() - 25):m.start()]
+            after = ln[m.end():m.end() + 18]
+            near = before[-14:] + " " + after
+            if DOORS_RE.search(near) and not END_RE.search(near):
+                kind = "doors"
+            elif END_RE.search(near):
+                kind = "end"
+            else:
+                kind = "main"
+            found.append((start, end, kind, has_date, len(found)))
+
+    mains = [f for f in found if f[2] == "main"]
+    if mains:
+        dated = [f for f in mains if f[3]]
+        pick = (dated or mains)[0]
+        # Several different times and none tied to the date: likely a list of
+        # screenings on other days. Don't guess.
+        if not dated and len({f[0] for f in mains}) > 4:
+            return {}
+    else:
+        doors = [f for f in found if f[2] == "doors"]
+        if not doors:
+            return {}
+        pick = doors[0]
+    start, end = pick[0], pick[1]
+    ends = [f[0] for f in found if f[2] == "end" and f[0] > start]
+    if ends:
+        end = max(ends)
+    out = {"start": f"{start[0]:02d}:{start[1]:02d}"}
+    if end and end > start:
+        out["end"] = f"{end[0]:02d}:{end[1]:02d}"
+    return out
 
 
 # ---------------------------------------------------------------- ics output
@@ -330,6 +507,8 @@ def vevent(ev: dict, now: datetime, prefix: str = "") -> list[str]:
     default_loc = f"Goethe-Institut {city.get('name', '')}".strip()
     lines.append(f"LOCATION:{ics_escape(ev.get('location') or default_loc)}")
     desc = ev.get("description", "")
+    if ev.get("time_source") == "description":
+        desc = "(Time taken from the event description; check the event page.)\n\n" + desc
     if len(desc) > 1500:
         desc = desc[:1500].rsplit(" ", 1)[0] + " …"
     if ev.get("link"):
@@ -390,6 +569,7 @@ def main() -> int:
     cache_path, out_dir = Path(args.cache), Path(args.out_dir)
     cache = load_cache(cache_path)
     failed = []
+    blocked_in_a_row = 0
 
     for code, city in CITY.items():
         print(f"{city['name']}:")
@@ -415,6 +595,7 @@ def main() -> int:
             # Re-read pages for upcoming events (details can change);
             # past events keep what was read before.
             need = (not args.no_details and item.get("link")
+                    and blocked_in_a_row < PAGE_BLOCK_LIMIT
                     and (last_day >= today - timedelta(days=1) or not old.get("checked")))
             if need:
                 try:
@@ -429,9 +610,28 @@ def main() -> int:
                         ev.pop(k, None)
                     ev.update(details)
                     ev["checked"] = True
+                    if details.get("start"):
+                        ev["time_source"] = "page"
+                    blocked_in_a_row = 0
+                except Blocked:
+                    blocked_in_a_row += 1
+                    if blocked_in_a_row == PAGE_BLOCK_LIMIT:
+                        print("  ! goethe.de is refusing event-page requests from this network "
+                              "(HTTP 403). Skipping event pages for the rest of this run; "
+                              "saved times are kept.", file=sys.stderr)
                 except Exception as exc:  # noqa: BLE001 - keep any cached details
                     print(f"  ! details unavailable for {item['title']!r}: {exc}", file=sys.stderr)
+            # No time from the event page: look for one in the description.
+            if "end_date" not in ev and ev.get("time_source") != "page":
+                for k in ("start", "end", "tz", "time_source"):
+                    ev.pop(k, None)
+                guess = times_from_description(ev.get("description", ""), date.fromisoformat(ev["date"]))
+                if guess:
+                    ev.update(guess, time_source="description")
+            sys.stderr.flush()
             when = ("until " + ev["end_date"]) if ev.get("end_date") else ev.get("start", "all-day")
+            if ev.get("time_source") == "description":
+                when += "*"
             print(f"  {ev['date']} {when:>17}  {ev['title']}  @ {ev.get('location', '-')}")
             cache[key] = ev
 
