@@ -99,38 +99,6 @@ DESCRIPTION:Join us\, the Villa Aurora\, the Thomas Mann House\, and our pa
  n is the festival for the digital society and thus the …
 END:VEVENT
 BEGIN:VEVENT
-UID:goethe-27384298@goethe-us-calendar
-DTSTAMP:20261215T121810Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-TRANSP:TRANSPARENT
-SUMMARY:Exhibition Opening: Survive\, Thrive or Die: The Poor Kids on LSD (
- Exhibition Opening)
-LOCATION:Goethe-Institut Los Angeles
-CATEGORIES:Events
-DESCRIPTION:Join us\, Artist Melody Mayer\, punks\, Artists\, partners\, an
- d friends on Thursday\, November 19th 2026 from 7:00-9:30 PM for the openi
- ng reception & Artist Talk for the multimedia exhibition SURVIVE\, THRIVE\
- , OR DIE: THE POOR KIDS ON LSD.\nSURVIVE\, THRIVE\, OR DIE: THE POOR KIDS 
- ON LSD\nDelve into the largely unexplored phenomena of Los Angeles punk ro
- ck gangs from the 1980s and 90s through the lens of The Poor Kids on LSD (
- PKL) crew. Beginning with sparks of mischief and mayhem while skateboardin
- g to punk rock shows across Los Angeles\, PKL morphed into becoming venera
- ble keepers of the punk scene’s flame. Through Survive\, Thrive or Die\,
-  this movement and intangible cultural heritage goes beyond the scope of d
- ocumentary and tells the story of punks through first-hand recollections\,
-  with glimpses into the orbit of the multi-generational PKL and their infa
- mous punk house\, the Poor Kids Mansion\, revealing a gritty and bewitchin
- g essence of community\, music and preservation. Curated by anthropologist
-  and film director Melody Mayer\, the exhibition unfurls previously unseen
-  material from her personal archive to showcase immersive video installati
- ons\, documentary footage\, archival and contemporary music performances\,
-  PKL oral histories\, vintage flyers\, and interviews with punk elders inc
- luding DH Peligro (Dead Kennedys)\, Dick Lucas (Subhumans)\, Kira Roessler
-  (Black Flag)\, and Paul Roessler (Screamers).\nWith special thanks to the
-  invaluable contributions of Russell Mackay as well as the …
-END:VEVENT
-BEGIN:VEVENT
 UID:goethe-27384320@goethe-us-calendar
 DTSTAMP:20261215T121810Z
 DTSTART;VALUE=DATE:20261119
@@ -165,33 +133,63 @@ END:VEVENT
 BEGIN:VEVENT
 UID:goethe-27389441@goethe-us-calendar
 DTSTAMP:20261215T121810Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-TRANSP:TRANSPARENT
+DTSTART:20261119T180000Z
+DTEND:20261119T220000Z
 SUMMARY:The Year Was: 1995 - Annett Scheffel + Martin Wong (RADIO)
 LOCATION:Goethe-Institut Los Angeles
 CATEGORIES:Events
-DESCRIPTION:Tune in to dublab.com on Thursday\, November 19th from 10am -2p
- m for a special episode of THE YEAR WAS\, hosted by Annett Scheffel.\nIn e
- ach show\, Annett takes listeners on a journey back in time to explore a d
- ifferent year\, asking What did music sound like around the world\, across
-  different pop culture genres and scenes? What else was happening at that 
- time? And how does that resonate today?\nThis episode is the last of a fou
- r-part series presented in cooperation with the Goethe-Institut as part of
-  the project Alle gegen Alles. Punk@50 The series weaves together music an
- d voices from both sides of the Atlantic to shed light on punk's significa
- nce\, impact\, and legacy in different historical contexts\, and its conne
- ctions to today. Focusing on the year 1995\, Annett is joined by Martin Wo
- ng\, an LA-based journalist\, activist\, and co-founder and editor of Gian
- t Robot (1994-2010). Wong also worked on the Save Music in Chinatown serie
- s of DIY punk benefit concerts to support music\, public education\, and k
- ids from 2013-2022\, and has contributed to Razorcake zine since 2019.\nLI
- VE @ dublab.com\ndublab\nFounded in 1999\, dublab is a pioneer in communit
- y radio\, amplifying musicians\, DJs\, and creative voices from around the
-  world 24/7 at www.dublab.com.\nBased in Los Angeles\, dublab is a non-pro
- fit that supports hundreds of artists and cultural producers a year throug
- h their broadcast\, events\, exhibition\, and educational programs.\nThis 
- episode of THE YEAR WAS is hosted by dublab resident DJ …
+DESCRIPTION:(Time taken from the event description\; check the event page.)
+ \n\nTune in to dublab.com on Thursday\, November 19th from 10am -2pm for a
+  special episode of THE YEAR WAS\, hosted by Annett Scheffel.\nIn each sho
+ w\, Annett takes listeners on a journey back in time to explore a differen
+ t year\, asking What did music sound like around the world\, across differ
+ ent pop culture genres and scenes? What else was happening at that time? A
+ nd how does that resonate today?\nThis episode is the last of a four-part 
+ series presented in cooperation with the Goethe-Institut as part of the pr
+ oject Alle gegen Alles. Punk@50 The series weaves together music and voice
+ s from both sides of the Atlantic to shed light on punk's significance\, i
+ mpact\, and legacy in different historical contexts\, and its connections 
+ to today. Focusing on the year 1995\, Annett is joined by Martin Wong\, an
+  LA-based journalist\, activist\, and co-founder and editor of Giant Robot
+  (1994-2010). Wong also worked on the Save Music in Chinatown series of DI
+ Y punk benefit concerts to support music\, public education\, and kids fro
+ m 2013-2022\, and has contributed to Razorcake zine since 2019.\nLIVE @ du
+ blab.com\ndublab\nFounded in 1999\, dublab is a pioneer in community radio
+ \, amplifying musicians\, DJs\, and creative voices from around the world 
+ 24/7 at www.dublab.com.\nBased in Los Angeles\, dublab is a non-profit tha
+ t supports hundreds of artists and cultural producers a year through their
+  broadcast\, events\, exhibition\, and educational …
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27384298@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART:20261120T030000Z
+DTEND:20261120T053000Z
+SUMMARY:Exhibition Opening: Survive\, Thrive or Die: The Poor Kids on LSD (
+ Exhibition Opening)
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:(Time taken from the event description\; check the event page.)
+ \n\nJoin us\, Artist Melody Mayer\, punks\, Artists\, partners\, and frien
+ ds on Thursday\, November 19th 2026 from 7:00-9:30 PM for the opening rece
+ ption & Artist Talk for the multimedia exhibition SURVIVE\, THRIVE\, OR DI
+ E: THE POOR KIDS ON LSD.\nSURVIVE\, THRIVE\, OR DIE: THE POOR KIDS ON LSD\
+ nDelve into the largely unexplored phenomena of Los Angeles punk rock gang
+ s from the 1980s and 90s through the lens of The Poor Kids on LSD (PKL) cr
+ ew. Beginning with sparks of mischief and mayhem while skateboarding to pu
+ nk rock shows across Los Angeles\, PKL morphed into becoming venerable kee
+ pers of the punk scene’s flame. Through Survive\, Thrive or Die\, this m
+ ovement and intangible cultural heritage goes beyond the scope of document
+ ary and tells the story of punks through first-hand recollections\, with g
+ limpses into the orbit of the multi-generational PKL and their infamous pu
+ nk house\, the Poor Kids Mansion\, revealing a gritty and bewitching essen
+ ce of community\, music and preservation. Curated by anthropologist and fi
+ lm director Melody Mayer\, the exhibition unfurls previously unseen materi
+ al from her personal archive to showcase immersive video installations\, d
+ ocumentary footage\, archival and contemporary music performances\, PKL or
+ al histories\, vintage flyers\, and interviews with punk elders including 
+ DH Peligro (Dead Kennedys)\, Dick Lucas (Subhumans)\, Kira Roessler (Black
+  Flag)\, and Paul Roessler (Screamers).\nWith special thanks to …
 END:VEVENT
 BEGIN:VEVENT
 UID:goethe-27389987@goethe-us-calendar
@@ -239,33 +237,33 @@ END:VEVENT
 BEGIN:VEVENT
 UID:goethe-27393474@goethe-us-calendar
 DTSTAMP:20261215T121810Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-TRANSP:TRANSPARENT
+DTSTART:20261210T030000Z
+DTEND:20261210T050000Z
 SUMMARY:Wildes Herz (FILM)
 LOCATION:Goethe-Institut Los Angeles
 CATEGORIES:Events
-DESCRIPTION:Join us on Wednesday\, December 9th 2026 from 7:00 PM for a spe
- cial screening of German Actor/ Filmmaker Charly Hübner's documentary fil
- m WILDES HERZ.\nAdmission is free w/ RSVP.\nAll ages are welcome.\nLight r
- efreshments provided\nRSVP: WILDES HERZ\nPROGRAM:\n6:30 PM Doors open.\n7:
- 00 PM Welcoming + Introduction\n7:15 PM Film Screening: WILDES HERZ\n9:00 
- PM End of Event\nWILDES HERZ\nGermany (2017) 94 Minutes\, in German and En
- glish w/ English subtitles\nDirectors Charly Hübner\, Sebastian Schultz\,
-  Screenplay Charly Hübner (concept)\, Sebastian Schultz (concept)\, Cinem
- atography Martin Farkas\, Roman Schauerte\, Jean-Pierre Meyer-Gehrke\, Edi
- ting Sebastian Schultz\, Sound Moritz Springer\, Music Jörg Gollasch\, Fe
- ine Sahne Fischfilet (DE)\, Participation Jan 'Monchi' Gorkow\, Feine Sahn
- e Fischfilet (DE)\, Producers Lars Jessen\, Sebastian Schultz\, Mathieu Mi
- ville\, Production company Eichholz Film GmbH i.G. (Hamburg)\, in co-produ
- ction with Norddeutscher Rundfunk (NDR) (Hamburg)\nDocumentary about Feine
-  Sahne Fischfilet\, an East-German punk rock band\, and their vocalist Jan
-  "Monchi" Gorkow. Founded in Mecklenburg-West Pomerania in 2007\, the grou
- p has prominently rallied against racism\, sexism and homophobia in songs\
- , while at the same time urging people to stay in the region and trying to
-  fight frustration and the feeling of hopelessness. This has resulted in t
- he paradox that Feine Sahne Fischfilet is now one of the most successful G
- erman bands\, yet at the same time the group has been targeted by the …
+DESCRIPTION:(Time taken from the event description\; check the event page.)
+ \n\nJoin us on Wednesday\, December 9th 2026 from 7:00 PM for a special sc
+ reening of German Actor/ Filmmaker Charly Hübner's documentary film WILDE
+ S HERZ.\nAdmission is free w/ RSVP.\nAll ages are welcome.\nLight refreshm
+ ents provided\nRSVP: WILDES HERZ\nPROGRAM:\n6:30 PM Doors open.\n7:00 PM W
+ elcoming + Introduction\n7:15 PM Film Screening: WILDES HERZ\n9:00 PM End 
+ of Event\nWILDES HERZ\nGermany (2017) 94 Minutes\, in German and English w
+ / English subtitles\nDirectors Charly Hübner\, Sebastian Schultz\, Screen
+ play Charly Hübner (concept)\, Sebastian Schultz (concept)\, Cinematograp
+ hy Martin Farkas\, Roman Schauerte\, Jean-Pierre Meyer-Gehrke\, Editing Se
+ bastian Schultz\, Sound Moritz Springer\, Music Jörg Gollasch\, Feine Sah
+ ne Fischfilet (DE)\, Participation Jan 'Monchi' Gorkow\, Feine Sahne Fisch
+ filet (DE)\, Producers Lars Jessen\, Sebastian Schultz\, Mathieu Miville\,
+  Production company Eichholz Film GmbH i.G. (Hamburg)\, in co-production w
+ ith Norddeutscher Rundfunk (NDR) (Hamburg)\nDocumentary about Feine Sahne 
+ Fischfilet\, an East-German punk rock band\, and their vocalist Jan "Monch
+ i" Gorkow. Founded in Mecklenburg-West Pomerania in 2007\, the group has p
+ rominently rallied against racism\, sexism and homophobia in songs\, while
+  at the same time urging people to stay in the region and trying to fight 
+ frustration and the feeling of hopelessness. This has resulted in the para
+ dox that Feine Sahne Fischfilet is now one of the most successful German 
+ …
 END:VEVENT
 BEGIN:VEVENT
 UID:goethe-27400824@goethe-us-calendar

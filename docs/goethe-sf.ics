@@ -103,36 +103,35 @@ END:VEVENT
 BEGIN:VEVENT
 UID:goethe-27386729@goethe-us-calendar
 DTSTAMP:20261215T121810Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-TRANSP:TRANSPARENT
+DTSTART:20261119T200000Z
+DTEND:20261119T233000Z
 SUMMARY:Innovating Democracy (Roundtable)
 LOCATION:Goethe-Institut San Francisco
 URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
  l&event_id=27386729
 CATEGORIES:Events
-DESCRIPTION:Here in the Bay Area\, engineers build the systems that shape w
- hat billions of people read\, believe\, and share. Part of democracy’s f
- uture is being decided here. It is time the public had a say.\nThe region 
- has always been two things at once: a laboratory of technology and a stage
-  for dissent. From the Free Speech Movement in Berkeley to the garages of 
- Silicon Valley\, this is where people fought over who gets to speak and wh
- o writes the rules. Today that question is back.\nAt the Goethe-Institut\,
-  we bring together citizens\, technologists\, scholars\, and activists. We
-  debate propositions that are allowed to sting. Should AI be regulated lik
- e a medicine or like a tool? Is content moderation protection or censorshi
- p? How much trust does a technology deserve when we barely understand it?\
- nAI itself has a seat at the table. A platform moderates\, transcribes\, a
- nd analyzes the conversation in real time. It finds bridging statements be
- tween seemingly irreconcilable positions and shows which versions of a con
- sensus might be possible. In other words\, we test the machine on the very
-  question of how we want to govern it.\nAn experiment with an open outcome
- . That is the point.\nParticipation Requirements\nMust be 18 years or olde
- r\nBring your own laptop\nBe available for the full session (12:00 PM–3:
- 30 PM)\nAs the project focuses on American perspectives\, we especially en
- courage applications from participants who are not German nationals.\n\nht
- tps://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detail&eve
- nt_id=27386729
+DESCRIPTION:(Time taken from the event description\; check the event page.)
+ \n\nHere in the Bay Area\, engineers build the systems that shape what bil
+ lions of people read\, believe\, and share. Part of democracy’s future i
+ s being decided here. It is time the public had a say.\nThe region has alw
+ ays been two things at once: a laboratory of technology and a stage for di
+ ssent. From the Free Speech Movement in Berkeley to the garages of Silicon
+  Valley\, this is where people fought over who gets to speak and who write
+ s the rules. Today that question is back.\nAt the Goethe-Institut\, we bri
+ ng together citizens\, technologists\, scholars\, and activists. We debate
+  propositions that are allowed to sting. Should AI be regulated like a med
+ icine or like a tool? Is content moderation protection or censorship? How 
+ much trust does a technology deserve when we barely understand it?\nAI its
+ elf has a seat at the table. A platform moderates\, transcribes\, and anal
+ yzes the conversation in real time. It finds bridging statements between s
+ eemingly irreconcilable positions and shows which versions of a consensus 
+ might be possible. In other words\, we test the machine on the very questi
+ on of how we want to govern it.\nAn experiment with an open outcome. That 
+ is the point.\nParticipation Requirements\nMust be 18 years or older\nBrin
+ g your own laptop\nBe available for the full session (12:00 PM–3:30 PM)\
+ nAs the project focuses on American perspectives\, we especially encourage
+  applications from participants who are not German …\n\nhttps://www.goet
+ he.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detail&event_id=27386729
 END:VEVENT
 BEGIN:VEVENT
 UID:goethe-27387684@goethe-us-calendar

@@ -117,6 +117,8 @@
     "first_seen": "20261215T121810Z",
     "guid": "27350245",
     "link": "https://www.goethe.de/ins/us/en/sta/chi/ver.cfm?fuseaction=events.detail&event_id=27350245",
+    "start": "12:30",
+    "time_source": "description",
     "title": "European Day of Languages (Panel discussion, story hour & book swap)"
   },
   "chi/27350309": {
@@ -237,9 +239,12 @@
     "city": "los",
     "date": "2026-11-19",
     "description": "Join us, Artist Melody Mayer, punks, Artists, partners, and friends on Thursday, November 19th 2026 from 7:00-9:30 PM for the opening reception & Artist Talk for the multimedia exhibition SURVIVE, THRIVE, OR DIE: THE POOR KIDS ON LSD.\nSURVIVE, THRIVE, OR DIE: THE POOR KIDS ON LSD\nDelve into the largely unexplored phenomena of Los Angeles punk rock gangs from the 1980s and 90s through the lens of The Poor Kids on LSD (PKL) crew. Beginning with sparks of mischief and mayhem while skateboarding to punk rock shows across Los Angeles, PKL morphed into becoming venerable keepers of the punk scene’s flame. Through Survive, Thrive or Die, this movement and intangible cultural heritage goes beyond the scope of documentary and tells the story of punks through first-hand recollections, with glimpses into the orbit of the multi-generational PKL and their infamous punk house, the Poor Kids Mansion, revealing a gritty and bewitching essence of community, music and preservation. Curated by anthropologist and film director Melody Mayer, the exhibition unfurls previously unseen material from her personal archive to showcase immersive video installations, documentary footage, archival and contemporary music performances, PKL oral histories, vintage flyers, and interviews with punk elders including DH Peligro (Dead Kennedys), Dick Lucas (Subhumans), Kira Roessler (Black Flag), and Paul Roessler (Screamers).\nWith special thanks to the invaluable contributions of Russell Mackay as well as the collaborative efforts of filmmakers Antonio Cisneros and Will Vasquez.\nRSVP - EXHIBITION OPENING- SURVIVE, THRIVE, OR DIE\nAdmission is free w/ RSVP.\nAll ages are welcome.\nLight refreshments provided\nPROGRAM:\n6:30 PM Doors open.\n7:00 PM Welcoming + Introduction\n8:15 PM Introduction to the exhibition\n9:30 PM End of Event\nABOUT THE ARTIST\nMelody Mayer is an anthropologist and film director. A Los Angeles native who splits her time between Europe and the USA, her research-driven body of work interrogates disruption, architectures of belonging, and shifting forms of culture. With degrees in Film Studies and Visual and Media Anthropology from the American University of Paris and Freie Universität Berlin, Melody pursues complex storytelling derived from the nuances of social behavior and interpersonal relationships. She is a recipient of the Adobe Systems Emerging Director Award at Le Festival de Cannes.\nPrevious roles include membership within the Women in Film International Committee, co-curator with Film Festival Programming Committees overseeing numerous USA-based film festivals, inaugurating MA courses as lecturer of Digital Anthropology at Freie Universität Berlin, as well as directing and producing her own documentary and fiction films.\nSURVIVE, THRIVE, OR DIE: THE POOR KIDS ON LSD is on view at the Goethe-Institut from November 19th, 2026 - January 15th, 2027\nDuring Office Hours: November 19th, 2026 - January 15th, 2027\nMondays: CLOSED\nTuesday–Thursdays: 10:00 am – 5:00 pm\nFridays: 10:00 am – 3:00 pm\nPLEASE NOTE: The Goethe-Institut will be closed on November 26th + 27th, 2026 and from December 21st, 2026 - January 3rd, 2027\nSecure, free Parking is available at Metro/Retail parking structure with rear entrance to the Goethe-Institut located at\n674 S. Westlake Ave., Los Angeles, CA 90057\nPublic transport is possible with the red line to MacArthur Park/Westlake stop. Using carpool or ride-share options are appreciated.\nSURVIVE, THRIVE, OR DIE: THE POOR KIDS ON LSD is part of the Neighborhood Interpretive Center, a hyperlocal initiative of cultural programs that focus on and uplift the MacArthur Park/Westlake neighborhood and surrounding areas and presented as part of Alle gegen Alles. Punk@50, a project of the Goethe-Institutes in the United States and Mexico that marks the 50th anniversary of punk through exhibitions, concerts, film screenings, and discussions that focus on punk as a subculture, protest movement, and catalyst for self-determination.",
+    "end": "21:30",
     "first_seen": "20261215T121810Z",
     "guid": "27384298",
     "link": "",
+    "start": "19:00",
+    "time_source": "description",
     "title": "Exhibition Opening: Survive, Thrive or Die: The Poor Kids on LSD (Exhibition Opening)"
   },
   "los/27384320": {
@@ -258,9 +263,12 @@
     "city": "los",
     "date": "2026-11-19",
     "description": "Tune in to dublab.com on Thursday, November 19th from 10am -2pm for a special episode of THE YEAR WAS, hosted by Annett Scheffel.\nIn each show, Annett takes listeners on a journey back in time to explore a different year, asking What did music sound like around the world, across different pop culture genres and scenes? What else was happening at that time? And how does that resonate today?\nThis episode is the last of a four-part series presented in cooperation with the Goethe-Institut as part of the project Alle gegen Alles. Punk@50 The series weaves together music and voices from both sides of the Atlantic to shed light on punk's significance, impact, and legacy in different historical contexts, and its connections to today. Focusing on the year 1995, Annett is joined by Martin Wong, an LA-based journalist, activist, and co-founder and editor of Giant Robot (1994-2010). Wong also worked on the Save Music in Chinatown series of DIY punk benefit concerts to support music, public education, and kids from 2013-2022, and has contributed to Razorcake zine since 2019.\nLIVE @ dublab.com\ndublab\nFounded in 1999, dublab is a pioneer in community radio, amplifying musicians, DJs, and creative voices from around the world 24/7 at www.dublab.com.\nBased in Los Angeles, dublab is a non-profit that supports hundreds of artists and cultural producers a year through their broadcast, events, exhibition, and educational programs.\nThis episode of THE YEAR WAS is hosted by dublab resident DJ Annett Scheffel and is recorded, produced, and broadcast in partnership with dublab as part of Alle gegen Alles. Punk@50, a project of the Goethe-Institutes in the United States and Mexico that marks the 50th anniversary of punk through exhibitions, concerts, film screenings, and discussions that focus on punk as a subculture, protest movement, and catalyst for self-determination.",
+    "end": "14:00",
     "first_seen": "20261215T121810Z",
     "guid": "27389441",
     "link": "",
+    "start": "10:00",
+    "time_source": "description",
     "title": "The Year Was: 1995 - Annett Scheffel + Martin Wong (RADIO)"
   },
   "los/27389987": {
@@ -288,9 +296,12 @@
     "city": "los",
     "date": "2026-12-09",
     "description": "Join us on Wednesday, December 9th 2026 from 7:00 PM for a special screening of German Actor/ Filmmaker Charly Hübner's documentary film WILDES HERZ.\nAdmission is free w/ RSVP.\nAll ages are welcome.\nLight refreshments provided\nRSVP: WILDES HERZ\nPROGRAM:\n6:30 PM Doors open.\n7:00 PM Welcoming + Introduction\n7:15 PM Film Screening: WILDES HERZ\n9:00 PM End of Event\nWILDES HERZ\nGermany (2017) 94 Minutes, in German and English w/ English subtitles\nDirectors Charly Hübner, Sebastian Schultz, Screenplay Charly Hübner (concept), Sebastian Schultz (concept), Cinematography Martin Farkas, Roman Schauerte, Jean-Pierre Meyer-Gehrke, Editing Sebastian Schultz, Sound Moritz Springer, Music Jörg Gollasch, Feine Sahne Fischfilet (DE), Participation Jan 'Monchi' Gorkow, Feine Sahne Fischfilet (DE), Producers Lars Jessen, Sebastian Schultz, Mathieu Miville, Production company Eichholz Film GmbH i.G. (Hamburg), in co-production with Norddeutscher Rundfunk (NDR) (Hamburg)\nDocumentary about Feine Sahne Fischfilet, an East-German punk rock band, and their vocalist Jan \"Monchi\" Gorkow. Founded in Mecklenburg-West Pomerania in 2007, the group has prominently rallied against racism, sexism and homophobia in songs, while at the same time urging people to stay in the region and trying to fight frustration and the feeling of hopelessness. This has resulted in the paradox that Feine Sahne Fischfilet is now one of the most successful German bands, yet at the same time the group has been targeted by the Office for the Protection of the Constitution for its anti-authoritarian stance and allegedly extreme left-wing and violent lyrics. Officials of the police force even called them \"the most dangerous band in Mecklenburg-West Pomerania\". Renowned actor Charly Hübner hails from Mecklenburg-West Pomerania and for this documentary, he has accompanied the band over the course of three years on and off stage, at concerts and during an election campaign.\nPLEASE NOTE: The Goethe-Institut will be closed on November 26th + 27th, 2026 and from December 21st, 2026 - January 3rd, 2027\nSecure, free Parking is available at Metro/Retail parking structure with rear entrance to the Goethe-Institut located at\n674 S. Westlake Ave., Los Angeles, CA 90057\nPublic transport is possible with the red line to MacArthur Park/Westlake stop. Using carpool or ride-share options are appreciated.\nPresented as part of Alle gegen Alles. Punk@50, a project of the Goethe-Institutes in the United States and Mexico that marks the 50th anniversary of punk through exhibitions, concerts, film screenings, and discussions that focus on punk as a subculture, protest movement, and catalyst for self-determination.",
+    "end": "21:00",
     "first_seen": "20261215T121810Z",
     "guid": "27393474",
     "link": "",
+    "start": "19:00",
+    "time_source": "description",
     "title": "Wildes Herz (FILM)"
   },
   "los/27400824": {
@@ -319,9 +330,12 @@
     "city": "ney",
     "date": "2026-12-15",
     "description": "We're excited to welcome you to our next, free Conversation Hour in our library from 5-6pm on Tuesday, December 15.\nThis opportunity is meant for everyone who would like to have conversations in German or practice their German conversational skills. So whether you're \"neu\" to German speaking or \"erfahren\" does not matter at all. Everyone is welcome to this relaxed, informal meetup -- no agenda, no structure, no pressure.\nRegistration is not required. This is simply an open, casual space for you and fellow German speakers to drop in, connect, and chat at your own pace. Just show up and see where the conversation takes you!\nCode of Conduct:\nTo ensure respectful interaction in our “Konversationsstunden”, we ask all participants to observe the following rules:\nAlways be nice and friendly.\nDo not interrupt others.\nDo not interfere aggressively in conversations.\nListen and respond to your conversation partners.\nRespect other opinions and do not use personal insults.\nWe have no tolerance for discriminatory rhetorics. Racist, right-wing extremist, sexist, misogynistic or homophobic rhetoric will not be tolerated.\nViolations of this code of conduct will result in immediate exclusion and a permanent ban from the group. By participating in the “Konversationsstunde”, you agree to these rules. Anyone who does not abide by them will be excluded and not invited to further “Konversationsstunde” sessions.",
+    "end": "18:00",
     "first_seen": "20261215T121810Z",
     "guid": "27381480",
     "link": "https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27381480",
+    "start": "17:00",
+    "time_source": "description",
     "title": "Conversation Hour (Casual Meet Up)"
   },
   "ney/27381854": {
@@ -349,9 +363,12 @@
     "city": "ney",
     "date": "2027-02-05",
     "description": "In-Person Career Fair | Goethe-Institut New York\nEvent description:\nHigh school and college students: discover how German can launch your global future! Join us in person at the Goethe-Institut New York to connect with representatives from German and local universities, educational institutions, exchange organizations, and more. Whether you’re curious about studying in Germany or exploring career paths that value German language skills, this interactive event offers direct access to the people who can help you take the next step.\nHow it works:\nTo keep the space comfortable for everyone, each registered individual/group will be assigned one of three one-hour time blocks (10:00 to 11:00 AM, 11:00 AM to 12:00 PM, or 12:00 to 1:00 PM). During your block, move freely between partner tables and drop in on our Speaker Spotlights: short, moderated conversations on our stage in which students and professionals share how German has shaped their studies, careers, and lives. Participating partners and speakers will be listed as they are confirmed.\nEvent timeline:\n10:00 AM: Doors open\n10:00 to 11:00 AM: Time block 1\n11:00 AM to 12:00 PM: Time block 2\n12:00 to 1:00 PM: Time block 3\n1:00 PM: Doors close\nEach time block will include two Speaker Spotlights. Speakers will be announced as they are confirmed.\nRegistration:\nThis event is free to attend and open to high school and college students. Advance registration is required for all individuals and school groups. Teachers, please register with the number of students and chaperones who will be attending.\nOur team will assign each registered group a time block based on availability and space. Please do not finalize travel arrangements or field trip plans until you have received your confirmed block. Once you have registered, you will hear from us directly with your assignment.\nTravel stipend:\nFinancial support for travel costs may be available on a limited basis. Attendees are invited to indicate their need and provide a brief justification in the registration form. Submitting a request does not guarantee assistance, and all decisions will be communicated alongside your time block confirmation.",
+    "end": "13:00",
     "first_seen": "20261215T121810Z",
     "guid": "27388585",
     "link": "https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27388585",
+    "start": "10:00",
+    "time_source": "description",
     "title": "Career Booster German(y) (Career and Information Fair)"
   },
   "ney/27389477": {
@@ -451,9 +468,12 @@
     "city": "saf",
     "date": "2026-11-19",
     "description": "Here in the Bay Area, engineers build the systems that shape what billions of people read, believe, and share. Part of democracy’s future is being decided here. It is time the public had a say.\nThe region has always been two things at once: a laboratory of technology and a stage for dissent. From the Free Speech Movement in Berkeley to the garages of Silicon Valley, this is where people fought over who gets to speak and who writes the rules. Today that question is back.\nAt the Goethe-Institut, we bring together citizens, technologists, scholars, and activists. We debate propositions that are allowed to sting. Should AI be regulated like a medicine or like a tool? Is content moderation protection or censorship? How much trust does a technology deserve when we barely understand it?\nAI itself has a seat at the table. A platform moderates, transcribes, and analyzes the conversation in real time. It finds bridging statements between seemingly irreconcilable positions and shows which versions of a consensus might be possible. In other words, we test the machine on the very question of how we want to govern it.\nAn experiment with an open outcome. That is the point.\nParticipation Requirements\nMust be 18 years or older\nBring your own laptop\nBe available for the full session (12:00 PM–3:30 PM)\nAs the project focuses on American perspectives, we especially encourage applications from participants who are not German nationals.",
+    "end": "15:30",
     "first_seen": "20261215T121810Z",
     "guid": "27386729",
     "link": "https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detail&event_id=27386729",
+    "start": "12:00",
+    "time_source": "description",
     "title": "Innovating Democracy (Roundtable)"
   },
   "saf/27387684": {
@@ -524,6 +544,8 @@
     "first_seen": "20261215T121810Z",
     "guid": "27368164",
     "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27368164",
+    "start": "10:30",
+    "time_source": "description",
     "title": "Family Story Time (Story Time)"
   },
   "was/27371987": {
@@ -534,6 +556,8 @@
     "first_seen": "20261215T121810Z",
     "guid": "27371987",
     "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27371987",
+    "start": "18:30",
+    "time_source": "description",
     "title": "Truth and Love: Celebrating Václav Havel and Freedom of Expression (Theater, Music, Czech-style Beer, and Conversation)"
   },
   "was/27371998": {
@@ -544,6 +568,8 @@
     "first_seen": "20261215T121810Z",
     "guid": "27371998",
     "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27371998",
+    "start": "18:00",
+    "time_source": "description",
     "title": "Citizen Havel (Občan Havel) (Film Screening and Discussion)"
   },
   "was/27372006": {
@@ -554,6 +580,8 @@
     "first_seen": "20261215T121810Z",
     "guid": "27372006",
     "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27372006",
+    "start": "18:30",
+    "time_source": "description",
     "title": "Václav Havel’s \"Protest\" (Play Reading and Discussion)"
   },
   "was/27380310": {
@@ -564,6 +592,8 @@
     "first_seen": "20261215T121810Z",
     "guid": "27380310",
     "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27380310",
+    "start": "10:30",
+    "time_source": "description",
     "title": "Family Story Time (Story Time)"
   },
   "was/27380320": {
@@ -574,6 +604,8 @@
     "first_seen": "20261215T121810Z",
     "guid": "27380320",
     "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27380320",
+    "start": "10:30",
+    "time_source": "description",
     "title": "Family Story Time (Story Time)"
   },
   "was/27382554": {
@@ -584,6 +616,8 @@
     "first_seen": "20261215T121810Z",
     "guid": "27382554",
     "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27382554",
+    "start": "10:30",
+    "time_source": "description",
     "title": "Family Story Time (Story Time)"
   },
   "was/27400601": {
@@ -594,6 +628,8 @@
     "first_seen": "20261215T121810Z",
     "guid": "27400601",
     "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27400601",
+    "start": "10:30",
+    "time_source": "description",
     "title": "Family Story Time (Story Time)"
   },
   "was/27400608": {
@@ -604,6 +640,8 @@
     "first_seen": "20261215T121810Z",
     "guid": "27400608",
     "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27400608",
+    "start": "10:30",
+    "time_source": "description",
     "title": "Family Story Time (Story Time)"
   }
 }
