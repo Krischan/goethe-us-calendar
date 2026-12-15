@@ -1,0 +1,283 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//goethe-us-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Goethe-Institut Washington
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:goethe-27371987@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Truth and Love: Celebrating Václav Havel and Freedom of Expression
+  (Theater\, Music\, Czech-style Beer\, and Conversation)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27371987
+CATEGORIES:Events
+DESCRIPTION:This series marks the 90th anniversary of Havel's birth\, led b
+ y the Embassy of the Czech Republic and partners in fall 2026. Through the
+ ater\, public dialogue\, and youth creativity\, the project honors Havel
+ ’s lifelong defense of human dignity and the power of truth. The audienc
+ e will explore the moral courage of those who speak out under repression\,
+  examine today's challenges to free expression\, and embrace their own cap
+ acity to spark change. Inspired by Havel's conviction that even one voice 
+ can make a difference\, this program invites our community to actively ref
+ lect on what it means to safeguard freedom in our time.\nCheck out all the
+  events in the series at https://www.eventbrite.com/cc/truth-love-celebrat
+ ing-vaclav-havel-4881001\nThis event is in collaboration with European Uni
+ on National Institutes of Culture (EUNIC) in celebration of The Art of Fre
+ edom: Voices of Expression from Europe to America. More information can be
+  found here: The Art of Freedom - EUNIC.\nRolling Barrels and Banter\nDate
+ : October 8\, 2026\, at 6:30 pm (Doors open at 6 pm)\nLocation: Lost Gener
+ ation Brewing Company 327 S Street NE\, Washington\, DC 20002\nRaise a gla
+ ss to Václav Havel’s 90th birthday with an informal evening of theater\
+ , music\, Czech-style beer\, and conversation. Georgetown University stude
+ nts\, directed by Theater Professor Maya E. Roth\, will read excerpts from
+  Audience\, Havel’s witty play inspired by his experience working in a b
+ rewery. Recorded music from the Czechoslovak dissident …\n\nhttps://www.
+ goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=2737
+ 1987
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27368164@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Family Story Time (Story Time)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27368164
+CATEGORIES:Events
+DESCRIPTION:The Watha T. Daniel/Shaw Library may be closed for renovations\
+ , but the story time fun won’t stop! Hosted by the Watha T. Daniel/Shaw 
+ Library at the Goethe-Institut\, join Shaw Library staff for a 30-minute s
+ tory time designed for ages 0–5. Promoting early literacy skills through
+  books\, songs\, rhymes\, and movement\, Family Story Time is a great way 
+ to further your child’s lifelong love of reading and learning. The whole
+  family is encouraged to participate!\nFind us in the Goethe-Institut even
+ t space on the following Tuesdays:\nSept 15 - Dec 15\, 2026 at 10:30am\nNo
+  registration required—everyone is welcome.\nSensory Note: Loud\; Large 
+ crowd\n\nhttps://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events
+ .detail&event_id=27368164
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27363909@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+TRANSP:TRANSPARENT
+SUMMARY:ZEITGEIST | Guests and Ghosts (ZEITGEIST | Literature Festival)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27363909
+CATEGORIES:Events
+DESCRIPTION:Join us for an evening of literature and conversation. In colla
+ boration with The Art of Freedom (EUNIC DC) and the Festival Neue Literatu
+ r in New York\, the Zeitgeist Literature Festival in Washington\, DC\, co-
+ organized with the Austrian Cultural Forum Washingtonand the Embassy of Sw
+ itzerland\, presents Guests and Ghosts\, featuring readings by and a conve
+ rsation among authors Tanja Paar (Austria)\, Michael Lentz (Germany)\, and
+  Laura Vogt (Switzerland). The conversation will be moderated by literary 
+ translator Alta L. Price\, who curated this year's festival.\nGuests and G
+ hosts brings together acclaimed German-language writers Tanja Paar\, Micha
+ el Lentz\, and Laura Vogt\, who explore history\, inheritance\, belonging\
+ , and accountability in their recent work\, and how forces beyond their ch
+ aracters’ control shape their conscious and unconscious choices. The aut
+ hors will read from their books\, discuss how they deploy literary tactics
+  to expand on inherited notions of hospitality and its opposites\, and exp
+ lore how history haunts their characters and plots.\nCome as our guest\, s
+ tay for the stories\, leave inspired.\n\nhttps://www.goethe.de/ins/us/en/s
+ ta/wsh/ver.cfm?fuseaction=events.detail&event_id=27363909
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27382554@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+TRANSP:TRANSPARENT
+SUMMARY:Family Story Time (Story Time)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27382554
+CATEGORIES:Events
+DESCRIPTION:The Watha T. Daniel/Shaw Library may be closed for renovations\
+ , but the story time fun won’t stop! Hosted by the Watha T. Daniel/Shaw 
+ Library at the Goethe-Institut\, join Shaw Library staff for a 30-minute s
+ tory time designed for ages 0–5. Promoting early literacy skills through
+  books\, songs\, rhymes\, and movement\, Family Story Time is a great way 
+ to further your child’s lifelong love of reading and learning. The whole
+  family is encouraged to participate!\nFind us in the Goethe-Institut even
+ t space on the following Tuesdays:\nSept 15 - Dec 15\, 2026 at 10:30am\nNo
+  registration required—everyone is welcome.\nSensory Note: Loud\; Large 
+ crowd\n\nhttps://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events
+ .detail&event_id=27382554
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27380310@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:Family Story Time (Story Time)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27380310
+CATEGORIES:Events
+DESCRIPTION:The Watha T. Daniel/Shaw Library may be closed for renovations\
+ , but the story time fun won’t stop! Hosted by the Watha T. Daniel/Shaw 
+ Library at the Goethe-Institut\, join Shaw Library staff for a 30-minute s
+ tory time designed for ages 0–5. Promoting early literacy skills through
+  books\, songs\, rhymes\, and movement\, Family Story Time is a great way 
+ to further your child’s lifelong love of reading and learning. The whole
+  family is encouraged to participate!\nFind us in the Goethe-Institut even
+ t space on the following Tuesdays:\nSept 15 - Dec 15\, 2026 at 10:30am\nNo
+  registration required—everyone is welcome.\nSensory Note: Loud\; Large 
+ crowd\n\nhttps://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events
+ .detail&event_id=27380310
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27371998@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Citizen Havel (Občan Havel) (Film Screening and Discussion)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27371998
+CATEGORIES:Events
+DESCRIPTION:This series marks the 90th anniversary of Havel's birth\, led b
+ y the Embassy of the Czech Republic and partners in fall 2026. Through the
+ ater\, public dialogue\, and youth creativity\, the project honors Havel
+ ’s lifelong defense of human dignity and the power of truth. The audienc
+ e will explore the moral courage of those who speak out under repression\,
+  examine today's challenges to free expression\, and embrace their own cap
+ acity to spark change. Inspired by Havel's conviction that even one voice 
+ can make a difference\, this program invites our community to actively ref
+ lect on what it means to safeguard freedom in our time.\nCheck out all the
+  events in the series at https://www.eventbrite.com/cc/truth-love-celebrat
+ ing-vaclav-havel-4881001\nThis event is in collaboration with European Uni
+ on National Institutes of Culture (EUNIC) in celebration of The Art of Fre
+ edom: Voices of Expression from Europe to America. More information can be
+  found here: The Art of Freedom - EUNIC.\nFilm Screening and Discussion: C
+ itizen Havel (Občan Havel)\nDate: November 16\, 2026\, Doors open at 6 pm
+ \nLocation: NYU Washington\, DC 1307 L Street NW\, Washington\, DC 20005\n
+ Directed by Miroslav Janek and Pavel Koutecký | 2007 | 120 minutes | Czec
+ h with English subtitles.\nDiscover the man behind the public figure in Ci
+ tizen Havel (Občan Havel)\, a candid\, humorous documentary chronicling V
+ áclav Havel’s years as Czech president. Behind-the-scenes footage offer
+ s an intimate portrait of a dissident playwright navigating …\n\nhttps:/
+ /www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id
+ =27371998
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27380320@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Family Story Time (Story Time)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27380320
+CATEGORIES:Events
+DESCRIPTION:The Watha T. Daniel/Shaw Library may be closed for renovations\
+ , but the story time fun won’t stop! Hosted by the Watha T. Daniel/Shaw 
+ Library at the Goethe-Institut\, join Shaw Library staff for a 30-minute s
+ tory time designed for ages 0–5. Promoting early literacy skills through
+  books\, songs\, rhymes\, and movement\, Family Story Time is a great way 
+ to further your child’s lifelong love of reading and learning. The whole
+  family is encouraged to participate!\nFind us in the Goethe-Institut even
+ t space on the following Tuesdays:\nSept 15 - Dec 15\, 2026 at 10:30am\nNo
+  registration required—everyone is welcome.\nSensory Note: Loud\; Large 
+ crowd\n\nhttps://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events
+ .detail&event_id=27380320
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27372006@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Václav Havel’s "Protest" (Play Reading and Discussion)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27372006
+CATEGORIES:Events
+DESCRIPTION:This series marks the 90th anniversary of Havel's birth\, led b
+ y the Embassy of the Czech Republic and partners in fall 2026. Through the
+ ater\, public dialogue\, and youth creativity\, the project honors Havel
+ ’s lifelong defense of human dignity and the power of truth. The audienc
+ e will explore the moral courage of those who speak out under repression\,
+  examine today's challenges to free expression\, and embrace their own cap
+ acity to spark change. Inspired by Havel's conviction that even one voice 
+ can make a difference\, this program invites our community to actively ref
+ lect on what it means to safeguard freedom in our time.\nCheck out all the
+  events in the series at https://www.eventbrite.com/cc/truth-love-celebrat
+ ing-vaclav-havel-4881001\nThis event is in collaboration with European Uni
+ on National Institutes of Culture (EUNIC) in celebration of The Art of Fre
+ edom: Voices of Expression from Europe to America. More information can be
+  found here: The Art of Freedom - EUNIC.\nPlay Reading and Discussion: Pro
+ test\nWhat happens when speaking the truth carries a personal cost? Actors
+  Drew Valins and David Millstone bring Václav Havel’s one-act play Prot
+ est to life in a reading followed by discussion. A conversation between tw
+ o writers who have made different choices under an authoritarian regime be
+ comes a compelling examination of compromise\, courage\, and personal resp
+ onsibility.\nDate/time: November 18\, 2026\, 6:30 pm (Doors open at 6 pm)\
+ nLocation: NYU Washington\, DC\, 1307 L Street NW\, …\n\nhttps://www.goe
+ the.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=2737200
+ 6
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27400601@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Family Story Time (Story Time)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27400601
+CATEGORIES:Events
+DESCRIPTION:The Watha T. Daniel/Shaw Library may be closed for renovations\
+ , but the story time fun won’t stop! Hosted by the Watha T. Daniel/Shaw 
+ Library at the Goethe-Institut\, join Shaw Library staff for a 30-minute s
+ tory time designed for ages 0–5. Promoting early literacy skills through
+  books\, songs\, rhymes\, and movement\, Family Story Time is a great way 
+ to further your child’s lifelong love of reading and learning. The whole
+  family is encouraged to participate!\nFind us in the Goethe-Institut even
+ t space on the following Tuesdays:\nSept 15 - Dec 15\, 2026 at 10:30am\nNo
+  registration required—everyone is welcome.\nSensory Note: Loud\; Large 
+ crowd\n\nhttps://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events
+ .detail&event_id=27400601
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27400608@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Family Story Time (Story Time)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27400608
+CATEGORIES:Events
+DESCRIPTION:The Watha T. Daniel/Shaw Library may be closed for renovations\
+ , but the story time fun won’t stop! Hosted by the Watha T. Daniel/Shaw 
+ Library at the Goethe-Institut\, join Shaw Library staff for a 30-minute s
+ tory time designed for ages 0–5. Promoting early literacy skills through
+  books\, songs\, rhymes\, and movement\, Family Story Time is a great way 
+ to further your child’s lifelong love of reading and learning. The whole
+  family is encouraged to participate!\nFind us in the Goethe-Institut even
+ t space on the following Tuesdays:\nSept 15 - Dec 15\, 2026 at 10:30am\nNo
+  registration required—everyone is welcome.\nSensory Note: Loud\; Large 
+ crowd\n\nhttps://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events
+ .detail&event_id=27400608
+END:VEVENT
+END:VCALENDAR

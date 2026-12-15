@@ -1,0 +1,290 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//goethe-us-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Goethe-Institut San Francisco
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:goethe-27368778@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+TRANSP:TRANSPARENT
+SUMMARY:Halloween-Screening: Zombie Films (Filmscreening)
+LOCATION:Goethe-Institut San Francisco
+URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
+ l&event_id=27368778
+CATEGORIES:Events
+DESCRIPTION:German cinema helped give birth to horror with classics like No
+ sferatu and The Cabinet of Dr. Caligari\, and a new generation of filmmake
+ rs is reviving that tradition today. After last year's look at the genre f
+ ilms of the 1970s\, this year we turn to the zombie\, one of horror's most
+  versatile figures and often read as an allegory for conformity\, racism\,
+  and capitalism.\nRammbock: Berlin Undead (Dir. Marvin Kren\, Germany 2010
+ \, 63 min.)\nHeartbroken Michael comes to Berlin to return his ex-girlfrie
+ nd's keys and ends up trapped in her apartment building during a zombie ou
+ tbreak. This was Germany's very first zombie film.\nEver After / Endzeit (
+ Dir. Carolina Hellsgård\, Germany 2018\, 90 min.)\nAfter a zombie epidemi
+ c\, two very different women flee from Weimar to Jena\, one of the last sa
+ fe cities. Along the way\, they discover that nature has taken over the wo
+ rld. The film is based on Olivia Vieweg's graphic novel and was made by an
+  all-female crew.\n\nhttps://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fusea
+ ction=events.detail&event_id=27368778
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27376538@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Navigating AI: Politics and Society in Germany and the United State
+ s (Conversation)
+LOCATION:Goethe-Institut San Francisco
+URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
+ l&event_id=27376538
+CATEGORIES:Events
+DESCRIPTION:Join the ACG and the Goethe-Institut San Francisco for a discus
+ sion with journalists Vladimir Balzer and Simon Book.\nThe San Francisco E
+ ric M. Warburg Chapter of the American Council on Germany and the Goethe-I
+ nstitut San Francisco cordially invite you to a discussion and luncheon wi
+ th Vladimir Balzer\, Award Winning Journalist and Moderator\, Deutschlandr
+ adio\, Felix Holtermann\, U.S. Bureau Chief\, Handelsblatt\, Steven E. Sok
+ ol\, President and CEO\, American Council on Germany.\nSimon Book was born
+  in 1986. He has worked for DER SPIEGEL since 2020 and has been serving as
+  its business correspondent in the United States since 2023. After studyin
+ g in Passau and Munich\, he trained at the German School of Journalism (De
+ utsche Journalistenschule). Beginning in 2011\, he worked as an editor at 
+ the Financial Times Deutschland\, and later as a reporter for both Handels
+ blatt and WirtschaftsWoche. As a Transatlantic Media Fellow with the Cente
+ r for Strategic and International Studies (CSIS)\, he spent several months
+  traveling across the United States in 2013. In 2016\, he returned to the 
+ U.S. as a Kellen Fellow of the American Council on Germany. He has receive
+ d numerous awards for his journalism\, including the German Journalist Pri
+ ze (Deutscher Journalistenpreis) and the Heinrich Heine Journalism Prize. 
+ He lives with his family in Berkeley\, California.\nVladimir Balzer is an 
+ award-winning radio journalist and moderator at Deutschlandradio. He grew 
+ up in Leipzig and studied in Dublin\, Venice\, and …\n\nhttps://www.goet
+ he.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detail&event_id=27376538
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27374570@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:YUMI (Filmscreening)
+LOCATION:Goethe-Institut San Francisco
+URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
+ l&event_id=27374570
+CATEGORIES:Events
+DESCRIPTION:Join us for a film screening of YUMI\, a documentary film that 
+ follows a movement of young Pacific advocates seeking to bring climate cha
+ nge before the International Court of Justice. Beginning at the University
+  of the South Pacific\, their campaign moves from a university setting to 
+ the international stage\, with the aim of protecting vulnerable island nat
+ ions and establishing clearer legal obligations for states to address clim
+ ate change.\nAs the campaign progresses\, the young advocates engage with 
+ ministers\, ambassadors and other international representatives\, navigati
+ ng the complexities of diplomacy and the challenges of building consensus.
+  At the heart of their efforts is a proposed resolution at the United Nati
+ ons that could pave the way for the International Court of Justice to clar
+ ify states’ responsibilities under international law in addressing clima
+ te change.\nThrough a close look at the people and negotiations behind thi
+ s initiative\, YUMI explores the role of international institutions in res
+ ponding to the climate crisis and the efforts of Pacific communities to ma
+ ke their voices heard on the global stage.\nThe film has received numerous
+  awards\, including the Audience Award Documentary Filmat the Max Ophüls 
+ Preis Film Festival in 2025.\n\nhttps://www.goethe.de/ins/us/en/sta/sfr/ve
+ r.cfm?fuseaction=events.detail&event_id=27374570
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27386729@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Innovating Democracy (Roundtable)
+LOCATION:Goethe-Institut San Francisco
+URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
+ l&event_id=27386729
+CATEGORIES:Events
+DESCRIPTION:Here in the Bay Area\, engineers build the systems that shape w
+ hat billions of people read\, believe\, and share. Part of democracy’s f
+ uture is being decided here. It is time the public had a say.\nThe region 
+ has always been two things at once: a laboratory of technology and a stage
+  for dissent. From the Free Speech Movement in Berkeley to the garages of 
+ Silicon Valley\, this is where people fought over who gets to speak and wh
+ o writes the rules. Today that question is back.\nAt the Goethe-Institut\,
+  we bring together citizens\, technologists\, scholars\, and activists. We
+  debate propositions that are allowed to sting. Should AI be regulated lik
+ e a medicine or like a tool? Is content moderation protection or censorshi
+ p? How much trust does a technology deserve when we barely understand it?\
+ nAI itself has a seat at the table. A platform moderates\, transcribes\, a
+ nd analyzes the conversation in real time. It finds bridging statements be
+ tween seemingly irreconcilable positions and shows which versions of a con
+ sensus might be possible. In other words\, we test the machine on the very
+  question of how we want to govern it.\nAn experiment with an open outcome
+ . That is the point.\nParticipation Requirements\nMust be 18 years or olde
+ r\nBring your own laptop\nBe available for the full session (12:00 PM–3:
+ 30 PM)\nAs the project focuses on American perspectives\, we especially en
+ courage applications from participants who are not German nationals.\n\nht
+ tps://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detail&eve
+ nt_id=27386729
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27387684@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+TRANSP:TRANSPARENT
+SUMMARY:European Cinefest: "Oh\, This Unspeakable Void" (Filmscreening)
+LOCATION:Goethe-Institut San Francisco
+URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
+ l&event_id=27387684
+CATEGORIES:Events
+DESCRIPTION:As Germany’s contribution to this year’s Ode to Joy: Europe
+ an CineFest\, the Goethe-Institut San Francisco and the German Consulate G
+ eneral San Francisco have selected Simon Verhoeven’s Oh\, This Unspeakab
+ le Void\, a tragicomedy about finding your place in life and learning to l
+ et go.\nAbout the Film\nAt 20\, Joachim is unexpectedly accepted into a pr
+ estigious acting school in Munich and moves in with his eccentric\, hard-d
+ rinking grandparents\, Inge and Hermann. Caught between the bizarre demand
+ s of drama school and the alcohol-fueled rituals of his grandparents’ ho
+ usehold\, he searches for his place in the world\, without knowing what ro
+ le he is actually meant to play. Based on Joachim Meyerhoff’s bestsellin
+ g autobiographical novel\, the film combines sharp humor with deep emotion
+ . Bruno Alexander and screen legend Senta Berger lead a brilliant cast in 
+ a story about grief\, identity\, and the gaps left behind by the people we
+  lose. A moving film about how to live\, how to love\, and how to move on.
+ \nAbout the Festival\nNow in its second edition\, Ode to Joy: European Cin
+ eFest is presented by the European Union Office in San Francisco in collab
+ oration with consulates and cultural organizations. Sixteen films from 17 
+ EU countries bring European cinema\, culture and dialogue to Bay Area audi
+ ences.\n\nhttps://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=event
+ s.detail&event_id=27387684
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27393447@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Kinderkino: Frau Holle (Filmscreening)
+LOCATION:Goethe-Institut San Francisco
+URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
+ l&event_id=27393447
+CATEGORIES:Events
+DESCRIPTION:Join us for a special winter matinee at our December Kinderkino
+ ! We’re inviting our youngest guests and their grown-ups to watch Frau H
+ olle (2008)\, with snacks included.\nAbout the film\nTwo sisters\, Marie a
+ nd Luise\, have very different attitudes toward hard work and toward other
+  people. When each of them ends up in the magical world of Frau Holle (als
+ o known in English as Mother Hulda or Old Mother Winter)\, they’re in fo
+ r very different experiences there and back home in their village.\nDirect
+ or Bodo Fürneisen’s modern retelling of the classic Grimm fairy tale us
+ es CGI to make the animals and plants talk and to bring Frau Holle’s enc
+ hanted world to life. The film first aired on Das Erste as part of its ann
+ ual Christmas fairy-tale series.\nAges: 4 and up\, with a supervising adul
+ t\nLanguage: German with English subtitles\nRuntime: 58 minutes\n\nhttps:/
+ /www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detail&event_id
+ =27393447
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27381576@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+TRANSP:TRANSPARENT
+SUMMARY:German Game Night (Game Night)
+LOCATION:Goethe-Institut San Francisco
+URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
+ l&event_id=27381576
+CATEGORIES:Events
+DESCRIPTION:This fall\, we will be hosting a monthly board game night for t
+ eens and adults to practice speaking German. Join us\, even if you're feel
+ ing rusty! We have a variety of games at the Institut to share and can ada
+ pt them to various language levels. Please RSVP soon to save your spot--we
+  need a minimum of 8 people\, so bring your family/friends!\nHope to see y
+ ou there! Light snacks will be served.\n\nhttps://www.goethe.de/ins/us/en/
+ sta/sfr/ver.cfm?fuseaction=events.detail&event_id=27381576
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27402232@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Metropolis (Filmscreening)
+LOCATION:Goethe-Institut San Francisco
+URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
+ l&event_id=27402232
+CATEGORIES:Events
+DESCRIPTION:In the city of Metropolis\, society is split into two classes. 
+ Above ground\, the rich enjoy lives of privilege. From his "New Tower of B
+ abel\," Joh Fredersen (Alfred Abel) controls the heart of the system: an u
+ nderground Moloch of machines and exploited workers. His son Freder (Gusta
+ v Fröhlich) is the only privileged person to question this inequality. He
+  goes down to the workers' city to find Maria (Brigitte Helm)\, whose serm
+ ons of love and classlessness give the workers hope. To stop her and the l
+ ooming uprising\, Fredersen has the inventor Rotwang (Rudolf Klein-Rogge) 
+ build a machine-man in Maria's image\, designed to plunge the workers into
+  ruin.\nFritz Lang's silent classic premiered in Berlin on January 10\, 19
+ 27. We're screening it 100 years later\, almost to the day. Its story is s
+ et in 2026\, so the future it imagined is now officially behind us. Consid
+ ered the prototype of the dystopian sci-fi film\, Metropolis owed much of 
+ its success to Jewish filmmakers such as producer Erich Pommer\, cinematog
+ rapher Karl Freund and effects pioneer Eugen Schüfftan. You'll see the 20
+ 10 restoration\, including footage believed lost for 80 years until it tur
+ ned up in Buenos Aires in 2008.\n\nhttps://www.goethe.de/ins/us/en/sta/sfr
+ /ver.cfm?fuseaction=events.detail&event_id=27402232
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27402800@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:German Game Night (Game Night)
+LOCATION:Goethe-Institut San Francisco
+URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
+ l&event_id=27402800
+CATEGORIES:Events
+DESCRIPTION:This year\, we will be hosting a monthly board game night for t
+ eens and adults to practice speaking German. Join us\, even if you're feel
+ ing rusty! We have a variety of games at the Institut to share and can ada
+ pt them to various language levels. Please RSVP soon to save your spot--we
+  need a minimum of 8 people\, so bring your family/friends!\nHope to see y
+ ou there! Light snacks will be served.\n\nhttps://www.goethe.de/ins/us/en/
+ sta/sfr/ver.cfm?fuseaction=events.detail&event_id=27402800
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27405440@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:Holofiction (Filmscreening)
+LOCATION:Goethe-Institut San Francisco
+URL:https://www.goethe.de/ins/us/en/sta/sfr/ver.cfm?fuseaction=events.detai
+ l&event_id=27405440
+CATEGORIES:Events
+DESCRIPTION:On January 27\, 1945\, Auschwitz-Birkenau was liberated. 82 yea
+ rs later\, on International Holocaust Remembrance Day\, the Goethe-Institu
+ t San Francisco presents Holofiction\, a film about how cinema has shaped 
+ the way we picture the Holocaust.\nFrom 1938 to today\, thousands of ficti
+ onal films and TV series have depicted Nazi persecution and the Holocaust.
+  Director Michal Kosakowski spent nearly a decade tracking down every fict
+ ional Holocaust film he could find and cataloguing the images that he foun
+ d kept repeating. The result is a montage of excerpts from more than 3\,00
+ 0 works. The film itself uses no spoken words\; a score by Paolo Marzocchi
+  ties the images together.\nViewed together\, these scenes show how strong
+ ly Holocaust imagery has been codified. The same motifs and storylines app
+ ear again and again until they form a visual language of their own.\nCo-pr
+ esented with the Jewish Film Institute. JFI Executive Director Lexi Leban 
+ will join to introduce the film.\n\nhttps://www.goethe.de/ins/us/en/sta/sf
+ r/ver.cfm?fuseaction=events.detail&event_id=27405440
+END:VEVENT
+END:VCALENDAR

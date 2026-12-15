@@ -1,0 +1,302 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//goethe-us-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Goethe-Institut Los Angeles
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:goethe-27375409@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+TRANSP:TRANSPARENT
+SUMMARY:Fatherland | Vaterland (FILM)\, through Nov 26\, 2026
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:Paweł Pawlikowski's award-winning film FATHERLAND will screen 
+ in Los Angeles in cooperation with MUBI and Laemmle Theaters and in San Di
+ ego as part of GERMAN CURRENTS KINO San Diego\, a partnership between the 
+ Goethe-Institut\, emago media\, and the Digital Gym Cinema.\nFATHERLAND wi
+ ll screen at the following cinemas:\nBeginning Friday\, October 23rd\n@ La
+ emmle Royal: 11523 Santa Monica Blvd.\, LA\, CA\, 90025\nTICKETS: FATHERLA
+ ND @ Laemmle Royal\nThursday\, Novmber 19th - Thursday\, Novmber 26th\n@Di
+ gital Gym:1100 Market st. San Diego\, CA\, 92101\nTICKETS: FATHERLAND @ Di
+ gital Gym\nFATHERLAND | VATERLAND\nPoland\, Germany\, Italy\, France (2026
+ ) 82 min. DCP Projection. German/English/French/Russian with English Subti
+ tles\nDirector Paweł Pawlikowski\nScreenplay Paweł Pawlikowski\, Henk Ha
+ ndloegten\nCinematography Łukasz Żal\nEditing Piotr Wójcik\, Paweł Paw
+ likowski\nCast Hanns Zischler\, Sandra Hüller\, August Diehl\, Anna Madel
+ ey\, Devid Striesow\, David Menkin\, Joachim Meyerhoff\, Enno Trebs\, Theo
+  Trebs\, Waldemar Kobus\, Milan Peschel\, Daniel Wagner\nExecutive Produce
+ rs Efe Çakarel\, Michael Weber\, Viola Fügen\, Andrea Scarso\, Timo Argi
+ llander\, Ognjen Dizdarevic\, Ilaria Zazzaro\, Luke Rivett\, Matthieu Prad
+ a\, Julien Delajoux\, Matthias Nicodeme\nProducers Mario Gianani\, Lorenzo
+  Mieli\, Ewa Puszczyńska\, Jeanne Tremsal\, Edward Berger\, Dimitri Rassa
+ m\, Lorenzo Gangarossa\nProduction Company Our Films (Rome)\, Extreme Emot
+ ions (Łódź)\, Nine Hours (Berlin)\, Chapter 2 (Paris)\nSet in the summe
+ r of 1949 amidst the rubble of a …
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27381632@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+TRANSP:TRANSPARENT
+SUMMARY:Germany’s Political Landscape: Left\, Right\, and Everything in B
+ etween (Talk)
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:Join the ACG and the Goethe-Institut for a lunch discussion wit
+ h award winning journalist Vladimir Balzer\, Moderator\, Deutschlandradio.
+ \nThe Los Angeles Eric M. Warburg Chapter of the American Council on Germa
+ ny and the Goethe-Institut cordially invite you to a discussion and lunche
+ on with Vladimir Balzer\, Award Winning Journalist and Moderator\, Deutsch
+ landradio on “Germany’s Political Landscape: Left\, Right\, and Everyt
+ hing in Between”\nTICKETS: Germany’s Political Landscape\nVladimir Bal
+ zer is an award-winning radio journalist and moderator at Deutschlandradio
+ . He grew up in Leipzig and studied in Dublin\, Venice\, and Leipzig. He b
+ egan his career as a presenter\, reporter\, and editor at Deutschlandradio
+  and MDR. Mr. Balzer hosts\, among other programs\, the daily program “F
+ azit – Kultur vom Tage” on Deutschlandfunk Kultur. In 2022\, he was se
+ lected to be a Kellen Fellow by the American Council on Germany. In 2023\,
+  he started as a correspondent at Deutschlandradio’s main studio in Berl
+ in. He is known as a commentator for German Television\, such as ZDF. He a
+ lso regularly reports for his broadcaster from the United States.\nMany th
+ anks to Sidley Austin LLP for hosting this event.
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27375305@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:Re: Publica Los Angeles (Conference)
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:Join us\, the Villa Aurora\, the Thomas Mann House\, and our pa
+ rtners re:publica from November 8-10\, 2026\, for the launch of re:publica
+  Los Angeles.\nComplete Program | Venue Details | Tickets\nre:publica Los 
+ Angeles 2026\nFrom 8 to 10 November 2026\, re:publica Los Angeles launches
+  a new festival and networking format that brings people from Europe and t
+ he United States together in Los Angeles. Its aim is to foster dialogue be
+ tween representatives of different industries and disciplines and to bring
+  creatives\, companies\, institutions and civil society actors from both c
+ ontinents into conversation with one another – as a deliberate statement
+  in times of great uncertainty and social polarisation. The goal is to ini
+ tiate new collaborations\, discuss shared challenges and build lasting tra
+ nsatlantic connections.\nThe program of the first re:publica Los Angeles c
+ omprises talks\, discussions and roundtables and creates space for exchang
+ e\, networking and new perspectives at the intersection of media\, film\, 
+ politics\, technology and culture. Special venues such as the Thomas Mann 
+ House and Villa Aurora provide a unique setting for these debates.\nThe 20
+ 26 edition marks the starting point for building a sustainable network and
+  establishing re:publica Los Angeles in the long term over the coming year
+ s – in particular for the 60th anniversary of the Berlin–Los Angeles s
+ ister city partnership in 2027.\nAbout re:publica Berlin\nre:publica Berli
+ n is the festival for the digital society and thus the …
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27384298@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Exhibition Opening: Survive\, Thrive or Die: The Poor Kids on LSD (
+ Exhibition Opening)
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:Join us\, Artist Melody Mayer\, punks\, Artists\, partners\, an
+ d friends on Thursday\, November 19th 2026 from 7:00-9:30 PM for the openi
+ ng reception & Artist Talk for the multimedia exhibition SURVIVE\, THRIVE\
+ , OR DIE: THE POOR KIDS ON LSD.\nSURVIVE\, THRIVE\, OR DIE: THE POOR KIDS 
+ ON LSD\nDelve into the largely unexplored phenomena of Los Angeles punk ro
+ ck gangs from the 1980s and 90s through the lens of The Poor Kids on LSD (
+ PKL) crew. Beginning with sparks of mischief and mayhem while skateboardin
+ g to punk rock shows across Los Angeles\, PKL morphed into becoming venera
+ ble keepers of the punk scene’s flame. Through Survive\, Thrive or Die\,
+  this movement and intangible cultural heritage goes beyond the scope of d
+ ocumentary and tells the story of punks through first-hand recollections\,
+  with glimpses into the orbit of the multi-generational PKL and their infa
+ mous punk house\, the Poor Kids Mansion\, revealing a gritty and bewitchin
+ g essence of community\, music and preservation. Curated by anthropologist
+  and film director Melody Mayer\, the exhibition unfurls previously unseen
+  material from her personal archive to showcase immersive video installati
+ ons\, documentary footage\, archival and contemporary music performances\,
+  PKL oral histories\, vintage flyers\, and interviews with punk elders inc
+ luding DH Peligro (Dead Kennedys)\, Dick Lucas (Subhumans)\, Kira Roessler
+  (Black Flag)\, and Paul Roessler (Screamers).\nWith special thanks to the
+  invaluable contributions of Russell Mackay as well as the …
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27384320@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Survive\, Thrive or Die: The Poor Kids on LSD (Exhibition)\, throug
+ h Jan 15\, 2027
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:SURVIVE\, THRIVE\, OR DIE: THE POOR KIDS ON LSD\nDelve into the
+  largely unexplored phenomena of Los Angeles punk rock gangs from the 1980
+ s and 90s through the lens of The Poor Kids on LSD (PKL) crew. Beginning w
+ ith sparks of mischief and mayhem while skateboarding to punk rock shows a
+ cross Los Angeles\, PKL morphed into becoming venerable keepers of the pun
+ k scene’s flame. Through Survive\, Thrive or Die\, this movement and int
+ angible cultural heritage goes beyond the scope of documentary and tells t
+ he story of punks through first-hand recollections\, with glimpses into th
+ e orbit of the multi-generational PKL and their infamous punk house\, the 
+ Poor Kids Mansion\, revealing a gritty and bewitching essence of community
+ \, music and preservation. Curated by anthropologist and film director Mel
+ ody Mayer\, the exhibition unfurls previously unseen material from her per
+ sonal archive to showcase immersive video installations\, documentary foot
+ age\, archival and contemporary music performances\, PKL oral histories\, 
+ vintage flyers\, and interviews with punk elders including DH Peligro (Dea
+ d Kennedys)\, Dick Lucas (Subhumans)\, Kira Roessler (Black Flag)\, and Pa
+ ul Roessler (Screamers).\nWith special thanks to the invaluable contributi
+ ons of Russell Mackay as well as the collaborative efforts of filmmakers A
+ ntonio Cisneros and Will Vasquez.\nABOUT THE ARTIST\nMelody Mayer is an an
+ thropologist and film director. A Los Angeles native who splits her time b
+ etween Europe and the USA\, her research-driven body of …
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27389441@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:The Year Was: 1995 - Annett Scheffel + Martin Wong (RADIO)
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:Tune in to dublab.com on Thursday\, November 19th from 10am -2p
+ m for a special episode of THE YEAR WAS\, hosted by Annett Scheffel.\nIn e
+ ach show\, Annett takes listeners on a journey back in time to explore a d
+ ifferent year\, asking What did music sound like around the world\, across
+  different pop culture genres and scenes? What else was happening at that 
+ time? And how does that resonate today?\nThis episode is the last of a fou
+ r-part series presented in cooperation with the Goethe-Institut as part of
+  the project Alle gegen Alles. Punk@50 The series weaves together music an
+ d voices from both sides of the Atlantic to shed light on punk's significa
+ nce\, impact\, and legacy in different historical contexts\, and its conne
+ ctions to today. Focusing on the year 1995\, Annett is joined by Martin Wo
+ ng\, an LA-based journalist\, activist\, and co-founder and editor of Gian
+ t Robot (1994-2010). Wong also worked on the Save Music in Chinatown serie
+ s of DIY punk benefit concerts to support music\, public education\, and k
+ ids from 2013-2022\, and has contributed to Razorcake zine since 2019.\nLI
+ VE @ dublab.com\ndublab\nFounded in 1999\, dublab is a pioneer in communit
+ y radio\, amplifying musicians\, DJs\, and creative voices from around the
+  world 24/7 at www.dublab.com.\nBased in Los Angeles\, dublab is a non-pro
+ fit that supports hundreds of artists and cultural producers a year throug
+ h their broadcast\, events\, exhibition\, and educational programs.\nThis 
+ episode of THE YEAR WAS is hosted by dublab resident DJ …
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27389987@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:European Short Film Night 3 (Film + Discussion)
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:SEE Fest 2016
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27393419@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:CANCELED - Die goldene Gans (FILM + HOLIDAY CRAFT WORKSHOP)
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:CANCELED - UNFORTUNATELY\, DUE TO UNFORESEEN CIRCUMSTANCES\, TH
+ IS EVENT HAS BEEN CANCELED.\nTHE GOLDEN GOOSE (DIE GOLDENE GANS)\nEast Ger
+ many (1964)\, 65 min. In German with English Subtitles\nDirector Siegfried
+  Hartmann\, Script Siegfried Hartmann\, Günter Kaltofen\, Dramaturg Gudru
+ n (Rammler) Deubener\, Margot Beichler\, Editor Hildegard Conrad-Nöller\,
+  Camera Karl Plintzner\, Set Design Hans-Jörg Mirr\, Costume Design Ingeb
+ org Wilfert\, Music (Score) Siegfried Bethmann\, Cast Fritz Decho Peter Do
+ mmisch Kaspar Eichel Uwe-Detlev Jessen\, Katharina Lind\, Gerhard Rachold\
+ , Gerd E. Schäfer\, Heinz Scholz\, Karin Ugowski\, Renate Usko\nBased on 
+ the classic german fairy tale The Golden Goose / Die goldene Gans as colle
+ cted by the Brothers Grimm\, this East German production\, directed by Sie
+ gfried Hartmann is a holiday favorite.\nKlaus is a young\, kind-hearted\, 
+ hardworking shoemaker\, whose lazy older brothers\, Kunz and Franz pick on
+  him and refuse to help in the workshop. One day\, while out on a family e
+ rrand\, Klaus helps an old woman\, who thanks him by giving him a goose wi
+ th feathers made of pure gold. The goose also has magical powers: Greedy\,
+  envious people get stuck to its feathers when they try to touch it. Soon\
+ , all sorts of greedy people try to touch the golden goose and get stuck. 
+ When the King announces that whoever can make his daughter laugh\, shall m
+ arry her\, the villagers flock to the court\, including Klaus…will he ma
+ ke her laugh? Shall they be married?\nSecure\, free Parking is available a
+ t …
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27393474@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Wildes Herz (FILM)
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:Join us on Wednesday\, December 9th 2026 from 7:00 PM for a spe
+ cial screening of German Actor/ Filmmaker Charly Hübner's documentary fil
+ m WILDES HERZ.\nAdmission is free w/ RSVP.\nAll ages are welcome.\nLight r
+ efreshments provided\nRSVP: WILDES HERZ\nPROGRAM:\n6:30 PM Doors open.\n7:
+ 00 PM Welcoming + Introduction\n7:15 PM Film Screening: WILDES HERZ\n9:00 
+ PM End of Event\nWILDES HERZ\nGermany (2017) 94 Minutes\, in German and En
+ glish w/ English subtitles\nDirectors Charly Hübner\, Sebastian Schultz\,
+  Screenplay Charly Hübner (concept)\, Sebastian Schultz (concept)\, Cinem
+ atography Martin Farkas\, Roman Schauerte\, Jean-Pierre Meyer-Gehrke\, Edi
+ ting Sebastian Schultz\, Sound Moritz Springer\, Music Jörg Gollasch\, Fe
+ ine Sahne Fischfilet (DE)\, Participation Jan 'Monchi' Gorkow\, Feine Sahn
+ e Fischfilet (DE)\, Producers Lars Jessen\, Sebastian Schultz\, Mathieu Mi
+ ville\, Production company Eichholz Film GmbH i.G. (Hamburg)\, in co-produ
+ ction with Norddeutscher Rundfunk (NDR) (Hamburg)\nDocumentary about Feine
+  Sahne Fischfilet\, an East-German punk rock band\, and their vocalist Jan
+  "Monchi" Gorkow. Founded in Mecklenburg-West Pomerania in 2007\, the grou
+ p has prominently rallied against racism\, sexism and homophobia in songs\
+ , while at the same time urging people to stay in the region and trying to
+  fight frustration and the feeling of hopelessness. This has resulted in t
+ he paradox that Feine Sahne Fischfilet is now one of the most successful G
+ erman bands\, yet at the same time the group has been targeted by the …
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27400824@goethe-us-calendar
+DTSTAMP:20261215T121810Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:B-Movie: Lust & Sound in West Berlin 1979-1989 (Film screening)
+LOCATION:Goethe-Institut Los Angeles
+CATEGORIES:Events
+DESCRIPTION:Join us and and our partners at the Digital Gym in Downtown San
+  Diego on Friday\, December 18th and Sunday\, December 20th for screenings
+  of the groundbreaking documentary\, B-Movie: LUST & SOUND IN WEST BERLIN 
+ 1979-1989\, capturing the unique punk rock spirit of Berlin's vibrant and 
+ chaotically creative punk and underground scene.\nPresented as part of GER
+ MAN CURRENTS KINO San Diego\, a partnership between the Goethe-Institut\, 
+ emago media\, and the Digital Gym Cinema\, with the support of AMONG FRIEN
+ DS – UNTER FREUNDEN\, a campaign of the Goethe-Institut USA to celebrate
+  and strengthen transatlantic friendship\, and as part of Alle gegen Alles
+ . Punk@50\, a project of the Goethe-Institutes in the US and Mexico that m
+ arks the 50th anniversary of punk through exhibitions\, concerts\, film sc
+ reenings\, and discussions that focus on punk as a subculture\, protest mo
+ vement\, and catalyst for self-determination.\nFriday\, December 18th and 
+ Sunday\, December 20th\n@Digital Gym: 1100 Market st. San Diego\, CA\, 921
+ 01\nKARTEN: B-MOVIE\nB-Movie: LUST & SOUND IN WEST BERLIN 1979-1989\nGerma
+ ny (2015)\, 92 min. in German and English with English subtitles\, DCP Pro
+ jection\nDirectors Jörg A. Hoppe\, Klaus Maeck\, Heiko Lange\, Screenplay
+  Jörg A. Hoppe\, Klaus Maeck\, Heiko Lange\, Cinematography Till Vielrose
+ \, Cast Mark Reeder\, Producers Jörg A. Hoppe\, Christoph Post\, Producti
+ on Company DEF Media/Berlin\, in co-production with Interzone Pictures/Ham
+ burg\, Scenes From/Berlin\n1980s West Berlin was a powder keg of music\, a
+ rt …
+END:VEVENT
+END:VCALENDAR
