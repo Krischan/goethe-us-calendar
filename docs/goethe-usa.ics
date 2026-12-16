@@ -1461,6 +1461,25 @@ DESCRIPTION:Join us and and our partners at the Digital Gym in Downtown San
  rt …
 END:VEVENT
 BEGIN:VEVENT
+UID:goethe-27407117@goethe-us-calendar
+DTSTAMP:20261216T055944Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:BOS · Happy Holidays (...and best wishes for the New Year!)
+LOCATION:Goethe-Institut Boston
+URL:https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_
+ id=27407117
+CATEGORIES:Events
+DESCRIPTION:Thank You for Being Part of Our Community!\nAs another year dra
+ ws to a close\, we want to express our heartfelt thanks to our wonderful a
+ udience. Your presence\, curiosity\, and enthusiasm make everything we do 
+ worthwhile. We can't wait to share new ideas\, exciting programs\, and ins
+ piring moments with you in 2027. Wishing you a peaceful holiday season and
+  a wonderful start to the New Year!\n\nhttps://www.goethe.de/ins/us/en/ver
+ .cfm?fuseaction=events.detail&event_id=27407117
+END:VEVENT
+BEGIN:VEVENT
 UID:goethe-27394146@goethe-us-calendar
 DTSTAMP:20261215T121810Z
 DTSTART;VALUE=DATE:20270104
@@ -1476,6 +1495,50 @@ DESCRIPTION:The first solo exhibition in New York and the first institution
  brings together paintings\, collages\, and works on paper\, centered on Az
  zam's sustained engagement with the city as landscape.\n\nhttps://www.goet
  he.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27394146
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27407225@goethe-us-calendar
+DTSTAMP:20261216T055944Z
+DTSTART:20270105T153000Z
+DTEND:20270105T173000Z
+SUMMARY:DC · Family Story Time (Story Time)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27407225
+CATEGORIES:Events
+DESCRIPTION:(Time taken from the event description\; check the event page.)
+ \n\nFamily Story Time continues in 2027! While the Watha T. Daniel/Shaw Li
+ brary is undergoing renovations\, its popular story time will continue to 
+ be hosted at the Goethe-Institut. The Shaw Library team invites children a
+ ges 0 to 5 and their families to enjoy 30 minutes of stories\, songs\, rhy
+ mes\, and movement. Together\, these activities help build early literacy 
+ skills while fostering a love of reading and learning. Come join the fun!\
+ nFind us in the Goethe-Institut event space on the following Tuesdays:\nSe
+ pt 15 - Dec 15\, 2026 at 10:30am\nNo registration required—everyone is w
+ elcome.\nSensory Note: Loud\; Large crowd\n\nhttps://www.goethe.de/ins/us/
+ en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27407225
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27407232@goethe-us-calendar
+DTSTAMP:20261216T055944Z
+DTSTART:20270112T153000Z
+DTEND:20270112T173000Z
+SUMMARY:DC · Family Story Time (Story Time)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27407232
+CATEGORIES:Events
+DESCRIPTION:(Time taken from the event description\; check the event page.)
+ \n\nFamily Story Time continues in 2027! While the Watha T. Daniel/Shaw Li
+ brary is undergoing renovations\, its popular story time will continue to 
+ be hosted at the Goethe-Institut. The Shaw Library team invites children a
+ ges 0 to 5 and their families to enjoy 30 minutes of stories\, songs\, rhy
+ mes\, and movement. Together\, these activities help build early literacy 
+ skills while fostering a love of reading and learning. Come join the fun!\
+ nFind us in the Goethe-Institut event space on the following Tuesdays:\nSe
+ pt 15 - Dec 15\, 2026 at 10:30am\nNo registration required—everyone is w
+ elcome.\nSensory Note: Loud\; Large crowd\n\nhttps://www.goethe.de/ins/us/
+ en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27407232
 END:VEVENT
 BEGIN:VEVENT
 UID:goethe-27389477@goethe-us-calendar
@@ -1529,6 +1592,28 @@ DESCRIPTION:In the city of Metropolis\, society is split into two classes.
  /ver.cfm?fuseaction=events.detail&event_id=27402232
 END:VEVENT
 BEGIN:VEVENT
+UID:goethe-27407239@goethe-us-calendar
+DTSTAMP:20261216T055944Z
+DTSTART:20270119T153000Z
+DTEND:20270119T173000Z
+SUMMARY:DC · Family Story Time (Story Time)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27407239
+CATEGORIES:Events
+DESCRIPTION:(Time taken from the event description\; check the event page.)
+ \n\nFamily Story Time continues in 2027! While the Watha T. Daniel/Shaw Li
+ brary is undergoing renovations\, its popular story time will continue to 
+ be hosted at the Goethe-Institut. The Shaw Library team invites children a
+ ges 0 to 5 and their families to enjoy 30 minutes of stories\, songs\, rhy
+ mes\, and movement. Together\, these activities help build early literacy 
+ skills while fostering a love of reading and learning. Come join the fun!\
+ nFind us in the Goethe-Institut event space on the following Tuesdays:\nSe
+ pt 15 - Dec 15\, 2026 at 10:30am\nNo registration required—everyone is w
+ elcome.\nSensory Note: Loud\; Large crowd\n\nhttps://www.goethe.de/ins/us/
+ en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27407239
+END:VEVENT
+BEGIN:VEVENT
 UID:goethe-27402800@goethe-us-calendar
 DTSTAMP:20261215T121810Z
 DTSTART;VALUE=DATE:20270120
@@ -1566,6 +1651,28 @@ DESCRIPTION:AI has entered the chat – in a big way. Pundits\, professors\
  for a lively conversation in which they dare to express their human-genera
  ted opinions on these questions and more.\n\nhttps://www.goethe.de/ins/us/
  en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27380686
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27407246@goethe-us-calendar
+DTSTAMP:20261216T055944Z
+DTSTART:20270126T153000Z
+DTEND:20270126T173000Z
+SUMMARY:DC · Family Story Time (Story Time)
+LOCATION:Goethe-Institut Washington
+URL:https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detai
+ l&event_id=27407246
+CATEGORIES:Events
+DESCRIPTION:(Time taken from the event description\; check the event page.)
+ \n\nFamily Story Time continues in 2027! While the Watha T. Daniel/Shaw Li
+ brary is undergoing renovations\, its popular story time will continue to 
+ be hosted at the Goethe-Institut. The Shaw Library team invites children a
+ ges 0 to 5 and their families to enjoy 30 minutes of stories\, songs\, rhy
+ mes\, and movement. Together\, these activities help build early literacy 
+ skills while fostering a love of reading and learning. Come join the fun!\
+ nFind us in the Goethe-Institut event space on the following Tuesdays:\nSe
+ pt 15 - Dec 15\, 2026 at 10:30am\nNo registration required—everyone is w
+ elcome.\nSensory Note: Loud\; Large crowd\n\nhttps://www.goethe.de/ins/us/
+ en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27407246
 END:VEVENT
 BEGIN:VEVENT
 UID:goethe-27405440@goethe-us-calendar

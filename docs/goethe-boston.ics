@@ -237,6 +237,25 @@ DESCRIPTION:Oh\, This Unspeakable Void\nAt the age of 20\, Joachim is unexp
  er.cfm?fuseaction=events.detail&event_id=27401587
 END:VEVENT
 BEGIN:VEVENT
+UID:goethe-27407117@goethe-us-calendar
+DTSTAMP:20261216T055944Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:Happy Holidays (...and best wishes for the New Year!)
+LOCATION:Goethe-Institut Boston
+URL:https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_
+ id=27407117
+CATEGORIES:Events
+DESCRIPTION:Thank You for Being Part of Our Community!\nAs another year dra
+ ws to a close\, we want to express our heartfelt thanks to our wonderful a
+ udience. Your presence\, curiosity\, and enthusiasm make everything we do 
+ worthwhile. We can't wait to share new ideas\, exciting programs\, and ins
+ piring moments with you in 2027. Wishing you a peaceful holiday season and
+  a wonderful start to the New Year!\n\nhttps://www.goethe.de/ins/us/en/ver
+ .cfm?fuseaction=events.detail&event_id=27407117
+END:VEVENT
+BEGIN:VEVENT
 UID:goethe-27403729@goethe-us-calendar
 DTSTAMP:20261215T121810Z
 DTSTART;VALUE=DATE:20270128

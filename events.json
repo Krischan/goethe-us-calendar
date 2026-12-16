@@ -99,6 +99,16 @@
     "link": "https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27403729",
     "title": "Concert: Electroacoustic cello recital (Concert)"
   },
+  "bos/27407117": {
+    "category": "Events",
+    "city": "bos",
+    "date": "2026-12-24",
+    "description": "Thank You for Being Part of Our Community!\nAs another year draws to a close, we want to express our heartfelt thanks to our wonderful audience. Your presence, curiosity, and enthusiasm make everything we do worthwhile. We can't wait to share new ideas, exciting programs, and inspiring moments with you in 2027. Wishing you a peaceful holiday season and a wonderful start to the New Year!",
+    "first_seen": "20261216T055944Z",
+    "guid": "27407117",
+    "link": "https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27407117",
+    "title": "Happy Holidays (...and best wishes for the New Year!)"
+  },
   "chi/27349343": {
     "category": "Events",
     "city": "chi",
@@ -640,6 +650,54 @@
     "first_seen": "20261215T121810Z",
     "guid": "27400608",
     "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27400608",
+    "start": "10:30",
+    "time_source": "description",
+    "title": "Family Story Time (Story Time)"
+  },
+  "was/27407225": {
+    "category": "Events",
+    "city": "was",
+    "date": "2027-01-05",
+    "description": "Family Story Time continues in 2027! While the Watha T. Daniel/Shaw Library is undergoing renovations, its popular story time will continue to be hosted at the Goethe-Institut. The Shaw Library team invites children ages 0 to 5 and their families to enjoy 30 minutes of stories, songs, rhymes, and movement. Together, these activities help build early literacy skills while fostering a love of reading and learning. Come join the fun!\nFind us in the Goethe-Institut event space on the following Tuesdays:\nSept 15 - Dec 15, 2026 at 10:30am\nNo registration required—everyone is welcome.\nSensory Note: Loud; Large crowd",
+    "first_seen": "20261216T055944Z",
+    "guid": "27407225",
+    "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27407225",
+    "start": "10:30",
+    "time_source": "description",
+    "title": "Family Story Time (Story Time)"
+  },
+  "was/27407232": {
+    "category": "Events",
+    "city": "was",
+    "date": "2027-01-12",
+    "description": "Family Story Time continues in 2027! While the Watha T. Daniel/Shaw Library is undergoing renovations, its popular story time will continue to be hosted at the Goethe-Institut. The Shaw Library team invites children ages 0 to 5 and their families to enjoy 30 minutes of stories, songs, rhymes, and movement. Together, these activities help build early literacy skills while fostering a love of reading and learning. Come join the fun!\nFind us in the Goethe-Institut event space on the following Tuesdays:\nSept 15 - Dec 15, 2026 at 10:30am\nNo registration required—everyone is welcome.\nSensory Note: Loud; Large crowd",
+    "first_seen": "20261216T055944Z",
+    "guid": "27407232",
+    "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27407232",
+    "start": "10:30",
+    "time_source": "description",
+    "title": "Family Story Time (Story Time)"
+  },
+  "was/27407239": {
+    "category": "Events",
+    "city": "was",
+    "date": "2027-01-19",
+    "description": "Family Story Time continues in 2027! While the Watha T. Daniel/Shaw Library is undergoing renovations, its popular story time will continue to be hosted at the Goethe-Institut. The Shaw Library team invites children ages 0 to 5 and their families to enjoy 30 minutes of stories, songs, rhymes, and movement. Together, these activities help build early literacy skills while fostering a love of reading and learning. Come join the fun!\nFind us in the Goethe-Institut event space on the following Tuesdays:\nSept 15 - Dec 15, 2026 at 10:30am\nNo registration required—everyone is welcome.\nSensory Note: Loud; Large crowd",
+    "first_seen": "20261216T055944Z",
+    "guid": "27407239",
+    "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27407239",
+    "start": "10:30",
+    "time_source": "description",
+    "title": "Family Story Time (Story Time)"
+  },
+  "was/27407246": {
+    "category": "Events",
+    "city": "was",
+    "date": "2027-01-26",
+    "description": "Family Story Time continues in 2027! While the Watha T. Daniel/Shaw Library is undergoing renovations, its popular story time will continue to be hosted at the Goethe-Institut. The Shaw Library team invites children ages 0 to 5 and their families to enjoy 30 minutes of stories, songs, rhymes, and movement. Together, these activities help build early literacy skills while fostering a love of reading and learning. Come join the fun!\nFind us in the Goethe-Institut event space on the following Tuesdays:\nSept 15 - Dec 15, 2026 at 10:30am\nNo registration required—everyone is welcome.\nSensory Note: Loud; Large crowd",
+    "first_seen": "20261216T055944Z",
+    "guid": "27407246",
+    "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27407246",
     "start": "10:30",
     "time_source": "description",
     "title": "Family Story Time (Story Time)"
