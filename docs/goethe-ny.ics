@@ -259,14 +259,69 @@ DESCRIPTION:AI has entered the chat – in a big way. Pundits\, professors\
  en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27380686
 END:VEVENT
 BEGIN:VEVENT
+UID:goethe-27408257@goethe-us-calendar
+DTSTAMP:20261217T175731Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:The Tattooed Man Tells All (Conversation & Film Screening)
+LOCATION:Goethe-Institut New York
+URL:https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detai
+ l&event_id=27408257
+CATEGORIES:Events
+DESCRIPTION:Join authors Leon Engler and Siri Hustvedt for a discussion of 
+ Engler's debut novel Botany of Madness\, a picaresque blend of memoir and 
+ fiction in which the protagonist is gripped by a fear that he'll lose his 
+ mind. In his family\, mental illness has shaped lives for generations\, an
+ d time in psychiatric wards has become almost a rite of passage. His battl
+ e to avoid inheriting his grandmother’s suicidal behavior\, his mother
+ ’s bipolar disorder\, or his father’s bouts with alcoholism and depres
+ sion spurs him to flee Germany for New York.\n\nhttps://www.goethe.de/ins/
+ us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27408257
+END:VEVENT
+BEGIN:VEVENT
 UID:goethe-27388585@goethe-us-calendar
 DTSTAMP:20261215T121810Z
+DTSTART:20270205T150000Z
+DTEND:20270205T180000Z
+SUMMARY:POSTPONED: Career Booster German(y) (Career and Information Fair)
+LOCATION:Goethe-Institut New York
+URL:https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detai
+ l&event_id=27388585
+CATEGORIES:Events
+DESCRIPTION:(Time taken from the event description\; check the event page.)
+ \n\nThe new date will be announced here as soon as it has been determined.
+ \nIn-Person Career Fair | Goethe-Institut New York\nEvent description:\nHi
+ gh school and college students: discover how German can launch your global
+  future! Join us in person at the Goethe-Institut New York to connect with
+  representatives from German and local universities\, educational institut
+ ions\, exchange organizations\, and more. Whether you’re curious about s
+ tudying in Germany or exploring career paths that value German language sk
+ ills\, this interactive event offers direct access to the people who can h
+ elp you take the next step.\nHow it works:\nTo keep the space comfortable 
+ for everyone\, each registered individual/group will be assigned one of th
+ ree one-hour time blocks (10:00 to 11:00 AM\, 11:00 AM to 12:00 PM\, or 12
+ :00 to 1:00 PM). During your block\, move freely between partner tables an
+ d drop in on our Speaker Spotlights: short\, moderated conversations on ou
+ r stage in which students and professionals share how German has shaped th
+ eir studies\, careers\, and lives. Participating partners and speakers wil
+ l be listed as they are confirmed.\nEvent timeline:\n10:00 AM: Doors open\
+ n10:00 to 11:00 AM: Time block 1\n11:00 AM to 12:00 PM: Time block 2\n12:0
+ 0 to 1:00 PM: Time block 3\n1:00 PM: Doors close\nEach time block will inc
+ lude two Speaker Spotlights. Speakers will be announced as they are confir
+ med.\nRegistration:\nThis event is free to attend and open …\n\nhttps://
+ www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=
+ 27388585
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27408945@goethe-us-calendar
+DTSTAMP:20261217T175731Z
 DTSTART:20270205T150000Z
 DTEND:20270205T180000Z
 SUMMARY:Career Booster German(y) (Career and Information Fair)
 LOCATION:Goethe-Institut New York
 URL:https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detai
- l&event_id=27388585
+ l&event_id=27408945
 CATEGORIES:Events
 DESCRIPTION:(Time taken from the event description\; check the event page.)
  \n\nIn-Person Career Fair | Goethe-Institut New York\nEvent description:\n
@@ -290,6 +345,6 @@ DESCRIPTION:(Time taken from the event description\; check the event page.)
  irmed.\nRegistration:\nThis event is free to attend and open to high schoo
  l and college students. Advance registration is required …\n\nhttps://ww
  w.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27
- 388585
+ 408945
 END:VEVENT
 END:VCALENDAR

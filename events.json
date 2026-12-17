@@ -109,6 +109,28 @@
     "link": "https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27407117",
     "title": "Happy Holidays (...and best wishes for the New Year!)"
   },
+  "bos/27408951": {
+    "category": "Events",
+    "city": "bos",
+    "date": "2027-01-13",
+    "description": "Start the new semester with SPARK! Join the Opening Workshop on Wednesday, January 13, at 6:00 PM EST to learn about SPARK offerings this semester. New and existing SPARK Labs are welcome.",
+    "first_seen": "20261217T175731Z",
+    "guid": "27408951",
+    "link": "https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27408951",
+    "start": "18:00",
+    "time_source": "description",
+    "title": "SPARK Opening Workshop Spring 2027 (Workshop)"
+  },
+  "bos/27408954": {
+    "category": "Events",
+    "city": "bos",
+    "date": "2027-01-26",
+    "description": "Participation in the SCHULWÄRTS! project involves your school hosting a trainee or\nnewly-qualified teacher from Germany for a placement lasting from eight to sixteen\nweeks. During their time at the school, the SCHULWÄRTS! scholarship holders perform\nactivities that include assisting in the classroom (with GFL) in the capacity of observation or co-teaching, as well as taking responsibility for planning themselves. At the same time they are communicating an up-to-date image of Germany to both German learners and local teachers, which increases interest in Germany and the German language. In addition, the scholarship holders can also support or deliver extra-curricular projects/events by arrangement with the school, on a variety of themes including sustainability, IT, music, theatre or sports. Join us for this information session to learn more about becoming a host school. Please note that SCHULWÄRTS! places teaching internships at Goethe-Institut partner schools around the world. German Schools Abroad and DSD schools are not part of the program. However, student teachers can complete an international teaching internship at these schools through the DAAD program “Lehramt.International.”",
+    "first_seen": "20261217T175731Z",
+    "guid": "27408954",
+    "link": "https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27408954",
+    "title": "Schulwärts! Information Session (Information Session)"
+  },
   "chi/27349343": {
     "category": "Events",
     "city": "chi",
@@ -372,14 +394,14 @@
     "category": "Events",
     "city": "ney",
     "date": "2027-02-05",
-    "description": "In-Person Career Fair | Goethe-Institut New York\nEvent description:\nHigh school and college students: discover how German can launch your global future! Join us in person at the Goethe-Institut New York to connect with representatives from German and local universities, educational institutions, exchange organizations, and more. Whether you’re curious about studying in Germany or exploring career paths that value German language skills, this interactive event offers direct access to the people who can help you take the next step.\nHow it works:\nTo keep the space comfortable for everyone, each registered individual/group will be assigned one of three one-hour time blocks (10:00 to 11:00 AM, 11:00 AM to 12:00 PM, or 12:00 to 1:00 PM). During your block, move freely between partner tables and drop in on our Speaker Spotlights: short, moderated conversations on our stage in which students and professionals share how German has shaped their studies, careers, and lives. Participating partners and speakers will be listed as they are confirmed.\nEvent timeline:\n10:00 AM: Doors open\n10:00 to 11:00 AM: Time block 1\n11:00 AM to 12:00 PM: Time block 2\n12:00 to 1:00 PM: Time block 3\n1:00 PM: Doors close\nEach time block will include two Speaker Spotlights. Speakers will be announced as they are confirmed.\nRegistration:\nThis event is free to attend and open to high school and college students. Advance registration is required for all individuals and school groups. Teachers, please register with the number of students and chaperones who will be attending.\nOur team will assign each registered group a time block based on availability and space. Please do not finalize travel arrangements or field trip plans until you have received your confirmed block. Once you have registered, you will hear from us directly with your assignment.\nTravel stipend:\nFinancial support for travel costs may be available on a limited basis. Attendees are invited to indicate their need and provide a brief justification in the registration form. Submitting a request does not guarantee assistance, and all decisions will be communicated alongside your time block confirmation.",
+    "description": "The new date will be announced here as soon as it has been determined.\nIn-Person Career Fair | Goethe-Institut New York\nEvent description:\nHigh school and college students: discover how German can launch your global future! Join us in person at the Goethe-Institut New York to connect with representatives from German and local universities, educational institutions, exchange organizations, and more. Whether you’re curious about studying in Germany or exploring career paths that value German language skills, this interactive event offers direct access to the people who can help you take the next step.\nHow it works:\nTo keep the space comfortable for everyone, each registered individual/group will be assigned one of three one-hour time blocks (10:00 to 11:00 AM, 11:00 AM to 12:00 PM, or 12:00 to 1:00 PM). During your block, move freely between partner tables and drop in on our Speaker Spotlights: short, moderated conversations on our stage in which students and professionals share how German has shaped their studies, careers, and lives. Participating partners and speakers will be listed as they are confirmed.\nEvent timeline:\n10:00 AM: Doors open\n10:00 to 11:00 AM: Time block 1\n11:00 AM to 12:00 PM: Time block 2\n12:00 to 1:00 PM: Time block 3\n1:00 PM: Doors close\nEach time block will include two Speaker Spotlights. Speakers will be announced as they are confirmed.\nRegistration:\nThis event is free to attend and open to high school and college students. Advance registration is required for all individuals and school groups. Teachers, please register with the number of students and chaperones who will be attending.\nOur team will assign each registered group a time block based on availability and space. Please do not finalize travel arrangements or field trip plans until you have received your confirmed block. Once you have registered, you will hear from us directly with your assignment.\nTravel stipend:\nFinancial support for travel costs may be available on a limited basis. Attendees are invited to indicate their need and provide a brief justification in the registration form. Submitting a request does not guarantee assistance, and all decisions will be communicated alongside your time block confirmation.",
     "end": "13:00",
     "first_seen": "20261215T121810Z",
     "guid": "27388585",
     "link": "https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27388585",
     "start": "10:00",
     "time_source": "description",
-    "title": "Career Booster German(y) (Career and Information Fair)"
+    "title": "POSTPONED: Career Booster German(y) (Career and Information Fair)"
   },
   "ney/27389477": {
     "category": "Events",
@@ -432,6 +454,29 @@
     "guid": "27394146",
     "link": "https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27394146",
     "title": "Inner Lining (Exhibition)"
+  },
+  "ney/27408257": {
+    "category": "Events",
+    "city": "ney",
+    "date": "2027-01-27",
+    "description": "Join authors Leon Engler and Siri Hustvedt for a discussion of Engler's debut novel Botany of Madness, a picaresque blend of memoir and fiction in which the protagonist is gripped by a fear that he'll lose his mind. In his family, mental illness has shaped lives for generations, and time in psychiatric wards has become almost a rite of passage. His battle to avoid inheriting his grandmother’s suicidal behavior, his mother’s bipolar disorder, or his father’s bouts with alcoholism and depression spurs him to flee Germany for New York.",
+    "first_seen": "20261217T175731Z",
+    "guid": "27408257",
+    "link": "https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27408257",
+    "title": "The Tattooed Man Tells All (Conversation & Film Screening)"
+  },
+  "ney/27408945": {
+    "category": "Events",
+    "city": "ney",
+    "date": "2027-02-05",
+    "description": "In-Person Career Fair | Goethe-Institut New York\nEvent description:\nHigh school and college students: discover how German can launch your global future! Join us in person at the Goethe-Institut New York to connect with representatives from German and local universities, educational institutions, exchange organizations, and more. Whether you’re curious about studying in Germany or exploring career paths that value German language skills, this interactive event offers direct access to the people who can help you take the next step.\nHow it works:\nTo keep the space comfortable for everyone, each registered individual/group will be assigned one of three one-hour time blocks (10:00 to 11:00 AM, 11:00 AM to 12:00 PM, or 12:00 to 1:00 PM). During your block, move freely between partner tables and drop in on our Speaker Spotlights: short, moderated conversations on our stage in which students and professionals share how German has shaped their studies, careers, and lives. Participating partners and speakers will be listed as they are confirmed.\nEvent timeline:\n10:00 AM: Doors open\n10:00 to 11:00 AM: Time block 1\n11:00 AM to 12:00 PM: Time block 2\n12:00 to 1:00 PM: Time block 3\n1:00 PM: Doors close\nEach time block will include two Speaker Spotlights. Speakers will be announced as they are confirmed.\nRegistration:\nThis event is free to attend and open to high school and college students. Advance registration is required for all individuals and school groups. Teachers, please register with the number of students and chaperones who will be attending.\nOur team will assign each registered group a time block based on availability and space. Please do not finalize travel arrangements or field trip plans until you have received your confirmed block. Once you have registered, you will hear from us directly with your assignment.\nTravel stipend:\nFinancial support for travel costs may be available on a limited basis. Attendees are invited to indicate their need and provide a brief justification in the registration form. Submitting a request does not guarantee assistance, and all decisions will be communicated alongside your time block confirmation.",
+    "end": "13:00",
+    "first_seen": "20261217T175731Z",
+    "guid": "27408945",
+    "link": "https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27408945",
+    "start": "10:00",
+    "time_source": "description",
+    "title": "Career Booster German(y) (Career and Information Fair)"
   },
   "saf/27368778": {
     "category": "Events",
