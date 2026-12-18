@@ -361,4 +361,31 @@ DESCRIPTION:A dual-language collection examining impermanence as the source
  ttps://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=2
  7403717
 END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27408987@goethe-us-calendar
+DTSTAMP:20261218T174508Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:ADHD\, Autism\, and Dyslexia: Supporting All Learners of German (Wo
+ rkshop)
+LOCATION:Goethe-Institut Boston
+URL:https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_
+ id=27408987
+CATEGORIES:Events
+DESCRIPTION:Recent research on neurodiversity has shed more light on the ne
+ eds of language learners in our classrooms. This engaging and practical wo
+ rkshop explores how German instruction can be designed to better support n
+ eurodivergent learners\, including students with ADHD\, autism\, and dysle
+ xia.\nParticipants will gain an understanding of how neurodivergent learni
+ ng processes influence language acquisition and will explore evidence-base
+ d strategies that can be implemented immediately in the classroom. Topics 
+ include:\nTargeted scaffolding and structured learning support\nDifferenti
+ ated task design\nPromoting learner autonomy\nInclusive and equitable asse
+ ssment practices\nCreating accessible materials that foster meaningful par
+ ticipation for all learners\nThe workshop combines research-informed insig
+ hts with hands-on activities and practical classroom applications.\nRegist
+ ration information and additional details will be shared soon.\n\nhttps://
+ www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27408987
+END:VEVENT
 END:VCALENDAR

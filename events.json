@@ -131,6 +131,16 @@
     "link": "https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27408954",
     "title": "Schulwärts! Information Session (Information Session)"
   },
+  "bos/27408987": {
+    "category": "Events",
+    "city": "bos",
+    "date": "2027-04-10",
+    "description": "Recent research on neurodiversity has shed more light on the needs of language learners in our classrooms. This engaging and practical workshop explores how German instruction can be designed to better support neurodivergent learners, including students with ADHD, autism, and dyslexia.\nParticipants will gain an understanding of how neurodivergent learning processes influence language acquisition and will explore evidence-based strategies that can be implemented immediately in the classroom. Topics include:\nTargeted scaffolding and structured learning support\nDifferentiated task design\nPromoting learner autonomy\nInclusive and equitable assessment practices\nCreating accessible materials that foster meaningful participation for all learners\nThe workshop combines research-informed insights with hands-on activities and practical classroom applications.\nRegistration information and additional details will be shared soon.",
+    "first_seen": "20261218T174508Z",
+    "guid": "27408987",
+    "link": "https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27408987",
+    "title": "ADHD, Autism, and Dyslexia: Supporting All Learners of German (Workshop)"
+  },
   "chi/27349343": {
     "category": "Events",
     "city": "chi",
@@ -477,6 +487,27 @@
     "start": "10:00",
     "time_source": "description",
     "title": "Career Booster German(y) (Career and Information Fair)"
+  },
+  "ney/27408948": {
+    "category": "Events",
+    "city": "ney",
+    "date": "2027-01-26",
+    "description": "Join Leo Baeck Institute to celebrate the English translation of Ulrich Alexander Boschwitz's lost classic Berlin Shuffle with translator Philip Boehm. In conversation with Lauren K. Wolfe, Boehm will discuss the novel’s literary and historical significance, the challenges of bringing Boschwitz’s work to English-language readers, and the author’s life and other writings.\nThe conversation will be followed by a Q&A, book sale, and reception.\nCo-sponsored by the Goethe-Institut New York.",
+    "first_seen": "20261218T174508Z",
+    "guid": "27408948",
+    "link": "https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27408948",
+    "title": "Berlin Shuffle: An Evening with Ulrich Boschwitz (Panel Discussion)"
+  },
+  "ney/27409017": {
+    "category": "Events",
+    "city": "ney",
+    "date": "2027-01-04",
+    "description": "The first solo exhibition in New York and the first institutional presentation in the United States of Syrian-German artist Tammam Azzam brings together paintings, collages, and works on paper, centered on Azzam's sustained engagement with the city as landscape.",
+    "end_date": "2027-03-11",
+    "first_seen": "20261218T174508Z",
+    "guid": "27409017",
+    "link": "https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27409017",
+    "title": "Inner Lining (Exhibition)"
   },
   "saf/27368778": {
     "category": "Events",

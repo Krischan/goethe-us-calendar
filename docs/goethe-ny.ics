@@ -218,6 +218,23 @@ DESCRIPTION:The first solo exhibition in New York and the first institution
  he.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27394146
 END:VEVENT
 BEGIN:VEVENT
+UID:goethe-27409017@goethe-us-calendar
+DTSTAMP:20261218T174508Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Inner Lining (Exhibition)\, through Mar 11\, 2027
+LOCATION:Goethe-Institut New York
+URL:https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detai
+ l&event_id=27409017
+CATEGORIES:Events
+DESCRIPTION:The first solo exhibition in New York and the first institution
+ al presentation in the United States of Syrian-German artist Tammam Azzam 
+ brings together paintings\, collages\, and works on paper\, centered on Az
+ zam's sustained engagement with the city as landscape.\n\nhttps://www.goet
+ he.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27409017
+END:VEVENT
+BEGIN:VEVENT
 UID:goethe-27389477@goethe-us-calendar
 DTSTAMP:20261215T121810Z
 DTSTART;VALUE=DATE:20270113
@@ -257,6 +274,27 @@ DESCRIPTION:AI has entered the chat – in a big way. Pundits\, professors\
  for a lively conversation in which they dare to express their human-genera
  ted opinions on these questions and more.\n\nhttps://www.goethe.de/ins/us/
  en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27380686
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27408948@goethe-us-calendar
+DTSTAMP:20261218T174508Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:Berlin Shuffle: An Evening with Ulrich Boschwitz (Panel Discussion)
+LOCATION:Goethe-Institut New York
+URL:https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detai
+ l&event_id=27408948
+CATEGORIES:Events
+DESCRIPTION:Join Leo Baeck Institute to celebrate the English translation o
+ f Ulrich Alexander Boschwitz's lost classic Berlin Shuffle with translator
+  Philip Boehm. In conversation with Lauren K. Wolfe\, Boehm will discuss t
+ he novel’s literary and historical significance\, the challenges of brin
+ ging Boschwitz’s work to English-language readers\, and the author’s l
+ ife and other writings.\nThe conversation will be followed by a Q&A\, book
+  sale\, and reception.\nCo-sponsored by the Goethe-Institut New York.\n\nh
+ ttps://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&ev
+ ent_id=27408948
 END:VEVENT
 BEGIN:VEVENT
 UID:goethe-27408257@goethe-us-calendar
