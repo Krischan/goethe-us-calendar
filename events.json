@@ -777,5 +777,16 @@
     "start": "10:30",
     "time_source": "description",
     "title": "Family Story Time (Story Time)"
+  },
+  "was/27408970": {
+    "category": "Events",
+    "city": "was",
+    "date": "2027-01-05",
+    "description": "The exhibition No More Offside tells the story of Gottfried Fuchs, the former star whose soccer career began in Karlsruhe in 1911. It traces his life’s journey—from great athletic triumphs to the painful experience of persecution, erasure, and flight from the Nazis, and finally to his new beginning in a foreign land, Canada.\nDuring the regular opening hours of the Institute.",
+    "end_date": "2027-02-28",
+    "first_seen": "20261219T171117Z",
+    "guid": "27408970",
+    "link": "https://www.goethe.de/ins/us/en/sta/wsh/ver.cfm?fuseaction=events.detail&event_id=27408970",
+    "title": "Duplicate No More Offside — the story of Gottfried Fuchs (Exhibition)"
   }
 }
