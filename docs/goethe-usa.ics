@@ -1865,6 +1865,23 @@ DESCRIPTION:Exploring electroacustic music from composers in Germany and be
  www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27403729
 END:VEVENT
 BEGIN:VEVENT
+UID:goethe-27409029@goethe-us-calendar
+DTSTAMP:20261222T192602Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:NY · Axine M & Solid Choir (Performance)
+LOCATION:Goethe-Institut New York
+URL:https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detai
+ l&event_id=27409029
+CATEGORIES:Events
+DESCRIPTION:The first solo exhibition in New York and the first institution
+ al presentation in the United States of Syrian-German artist Tammam Azzam 
+ brings together paintings\, collages\, and works on paper\, centered on Az
+ zam's sustained engagement with the city as landscape.\n\nhttps://www.goet
+ he.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27409029
+END:VEVENT
+BEGIN:VEVENT
 UID:goethe-27403717@goethe-us-calendar
 DTSTAMP:20261215T121810Z
 DTSTART;VALUE=DATE:20270205
@@ -1890,6 +1907,32 @@ DESCRIPTION:A dual-language collection examining impermanence as the source
  ms from Wisp have been featured in Poetry Magazine and The New Yorker\n\nh
  ttps://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=2
  7403717
+END:VEVENT
+BEGIN:VEVENT
+UID:goethe-27410959@goethe-us-calendar
+DTSTAMP:20261222T192602Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:BOS · No More Offside — The Story of Gottfried Fuchs (Exhibition
+ )\, through Mar 5\, 2027
+LOCATION:Goethe-Institut Boston
+URL:https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_
+ id=27410959
+CATEGORIES:Events
+DESCRIPTION:The exhibition No More Offside tells the story of Gottfried Fuc
+ hs\, the former star whose soccer career began in Karlsruhe in 1911. It tr
+ aces his life’s journey: from great athletic triumphs to the painful exp
+ erience of persecution\, erasure\, and flight from the Nazis\, and finally
+  to his new beginning in a foreign land\, Canada.\nThe exhibition is avail
+ able online in English and can be accessed at any time. German-language wo
+ rksheets for use in German classes and additional information are also mad
+ e available.\nThe exhibition will be on view at the Goethe-Institut Boston
+  from February 5 through March 5\, 2027. Visits are possible before and af
+ ter events at the Goethe-Institut as well as by appointment. To schedule a
+  visit\, please contact Dr. Cordula Hunold: cordula.hunold@goethe.de.\nExh
+ ibition opening: February 5\, 2027\, at 10:00 a.m.\n\nhttps://www.goethe.d
+ e/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27410959
 END:VEVENT
 BEGIN:VEVENT
 UID:goethe-27388585@goethe-us-calendar

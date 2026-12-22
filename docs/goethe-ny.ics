@@ -318,6 +318,23 @@ DESCRIPTION:Join authors Leon Engler and Siri Hustvedt for a discussion of
  us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27408257
 END:VEVENT
 BEGIN:VEVENT
+UID:goethe-27409029@goethe-us-calendar
+DTSTAMP:20261222T192602Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:Axine M & Solid Choir (Performance)
+LOCATION:Goethe-Institut New York
+URL:https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detai
+ l&event_id=27409029
+CATEGORIES:Events
+DESCRIPTION:The first solo exhibition in New York and the first institution
+ al presentation in the United States of Syrian-German artist Tammam Azzam 
+ brings together paintings\, collages\, and works on paper\, centered on Az
+ zam's sustained engagement with the city as landscape.\n\nhttps://www.goet
+ he.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27409029
+END:VEVENT
+BEGIN:VEVENT
 UID:goethe-27388585@goethe-us-calendar
 DTSTAMP:20261215T121810Z
 DTSTART:20270205T150000Z

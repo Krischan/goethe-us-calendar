@@ -365,6 +365,32 @@ DESCRIPTION:A dual-language collection examining impermanence as the source
  7403717
 END:VEVENT
 BEGIN:VEVENT
+UID:goethe-27410959@goethe-us-calendar
+DTSTAMP:20261222T192602Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+TRANSP:TRANSPARENT
+SUMMARY:No More Offside — The Story of Gottfried Fuchs (Exhibition)\, thr
+ ough Mar 5\, 2027
+LOCATION:Goethe-Institut Boston
+URL:https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_
+ id=27410959
+CATEGORIES:Events
+DESCRIPTION:The exhibition No More Offside tells the story of Gottfried Fuc
+ hs\, the former star whose soccer career began in Karlsruhe in 1911. It tr
+ aces his life’s journey: from great athletic triumphs to the painful exp
+ erience of persecution\, erasure\, and flight from the Nazis\, and finally
+  to his new beginning in a foreign land\, Canada.\nThe exhibition is avail
+ able online in English and can be accessed at any time. German-language wo
+ rksheets for use in German classes and additional information are also mad
+ e available.\nThe exhibition will be on view at the Goethe-Institut Boston
+  from February 5 through March 5\, 2027. Visits are possible before and af
+ ter events at the Goethe-Institut as well as by appointment. To schedule a
+  visit\, please contact Dr. Cordula Hunold: cordula.hunold@goethe.de.\nExh
+ ibition opening: February 5\, 2027\, at 10:00 a.m.\n\nhttps://www.goethe.d
+ e/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27410959
+END:VEVENT
+BEGIN:VEVENT
 UID:goethe-27408987@goethe-us-calendar
 DTSTAMP:20261218T174508Z
 DTSTART;VALUE=DATE:20270410

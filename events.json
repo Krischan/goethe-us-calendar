@@ -141,6 +141,17 @@
     "link": "https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27408987",
     "title": "ADHD, Autism, and Dyslexia: Supporting All Learners of German (Workshop)"
   },
+  "bos/27410959": {
+    "category": "Events",
+    "city": "bos",
+    "date": "2027-02-05",
+    "description": "The exhibition No More Offside tells the story of Gottfried Fuchs, the former star whose soccer career began in Karlsruhe in 1911. It traces his life’s journey: from great athletic triumphs to the painful experience of persecution, erasure, and flight from the Nazis, and finally to his new beginning in a foreign land, Canada.\nThe exhibition is available online in English and can be accessed at any time. German-language worksheets for use in German classes and additional information are also made available.\nThe exhibition will be on view at the Goethe-Institut Boston from February 5 through March 5, 2027. Visits are possible before and after events at the Goethe-Institut as well as by appointment. To schedule a visit, please contact Dr. Cordula Hunold: cordula.hunold@goethe.de.\nExhibition opening: February 5, 2027, at 10:00 a.m.",
+    "end_date": "2027-03-05",
+    "first_seen": "20261222T192602Z",
+    "guid": "27410959",
+    "link": "https://www.goethe.de/ins/us/en/ver.cfm?fuseaction=events.detail&event_id=27410959",
+    "title": "No More Offside — The Story of Gottfried Fuchs (Exhibition)"
+  },
   "chi/27349343": {
     "category": "Events",
     "city": "chi",
@@ -508,6 +519,16 @@
     "guid": "27409017",
     "link": "https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27409017",
     "title": "Inner Lining (Exhibition)"
+  },
+  "ney/27409029": {
+    "category": "Events",
+    "city": "ney",
+    "date": "2027-01-28",
+    "description": "The first solo exhibition in New York and the first institutional presentation in the United States of Syrian-German artist Tammam Azzam brings together paintings, collages, and works on paper, centered on Azzam's sustained engagement with the city as landscape.",
+    "first_seen": "20261222T192602Z",
+    "guid": "27409029",
+    "link": "https://www.goethe.de/ins/us/en/sta/ney/ver.cfm?fuseaction=events.detail&event_id=27409029",
+    "title": "Axine M & Solid Choir (Performance)"
   },
   "saf/27368778": {
     "category": "Events",
